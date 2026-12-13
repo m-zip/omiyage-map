@@ -11,7 +11,9 @@
 <meta property="og:title" content="西武池袋本店の限定お土産1選｜限定みやげ地図">
 <meta property="og:description" content="西武池袋本店（豊島区南池袋1-28-1）でしか買えない・買うべきお土産。ボンブ・エシレなど。価格と日持ち付き。">
 <meta property="og:url" content="https://sokodake.com/spot/seibu-ikebukuro/">
+
 <meta name="twitter:card" content="summary">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -24,10 +26,11 @@
   <a class="logo" href="/">限定<span>みやげ</span><span>地図</span></a>
   <nav class="site-nav" aria-label="サイト内">
     <a href="/tokyo/">東京23区</a><a href="/osaka/">大阪</a>
+    <a href="/station/">駅・街から</a>
+    <a href="/scene/">用途から</a>
     <a href="/chains/">地域限定チェーン</a>
     <a href="/#near">近くのお店</a>
-    <a href="/#finder">条件で探す</a>
-    <a href="/about/">このサイトについて</a>
+    <a href="/list/" class="nav-list">♡ 買い物リスト<span class="fav-count" hidden></span></a>
   </nav>
 </header>
 <main>
@@ -35,12 +38,14 @@
 <section class="section">
   <p class="eyebrow">東京 ・ 池袋</p>
   <h1>西武池袋本店で買える限定みやげ</h1>
-  <p class="lead">豊島区南池袋1-28-1</p>
+  <p class="lead">豊島区南池袋1-28-1 ・ 池袋駅に直結</p>
+  <p class="hours"><span>営業：施設の営業時間に準じます</span></p>
   <p class="note">池袋駅に直結しています。</p>
-  <p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%E8%A5%BF%E6%AD%A6%E6%B1%A0%E8%A2%8B%E6%9C%AC%E5%BA%97" target="_blank" rel="noopener">Googleマップで開く ↗</a></p>
+  <p class="btn-row"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=%E8%A5%BF%E6%AD%A6%E6%B1%A0%E8%A2%8B%E6%9C%AC%E5%BA%97" target="_blank" rel="noopener">Googleマップで開く ↗</a>
+  <a class="btn" href="/station/ikebukuro/">池袋のほかのお店</a></p>
 </section>
 <div class="split">
-  <section class="section"><h2>1品</h2><div class="spot"><ul class="items"><li><a href="/item/bombe-echire/">ボンブ・エシレ</a><span class="price">1個 540円</span><span class="sub"><span class="tag only">この店・この駅だけ</span> エシレ・パティスリー オ ブール ・ 日持ち 購入日含め3日</span></li></ul></div></section>
+  <section class="section"><h2>1品</h2><div class="spot"><ul class="items"><li><a href="/item/bombe-echire/">ボンブ・エシレ</a><span class="price">1個 540円</span><button type="button" class="fav" data-fav="bombe-echire" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> エシレ・パティスリー オ ブール ・ 日持ち 購入日含め3日</span></li></ul></div></section>
   <section class="section"><div class="map small" data-map="map-spot" role="region" aria-label="地図"></div><script type="application/json" id="map-spot">{"points": [{"n": "", "name": "西武池袋本店", "lat": 35.7295, "lng": 139.7115, "city": "tokyo", "url": "/spot/seibu-ikebukuro/", "count": 1}]}</script>
     <h2>東京のほかの場所</h2>
     <ul class="items spot"><li><a href="/spot/gransta-tokyo/">グランスタ東京</a><span class="price">10品</span></li><li><a href="/spot/asakusa-kameju/">浅草雷門 亀十</a><span class="price">1品</span></li><li><a href="/spot/funawa-honten/">舟和 本店</a><span class="price">2品</span></li><li><a href="/spot/shigemori-eishindo/">重盛永信堂</a><span class="price">1品</span></li><li><a href="/spot/chibaya-asakusa/">千葉屋</a><span class="price">1品</span></li><li><a href="/spot/matsuya-ginza/">松屋銀座</a><span class="price">1品</span></li><li><a href="/spot/ginza-tachibana/">銀座たちばな</a><span class="price">1品</span></li><li><a href="/spot/ginza-kuya/">空也</a><span class="price">1品</span></li><li><a href="/spot/ueno-usagiya/">うさぎや</a><span class="price">1品</span></li><li><a href="/spot/haneda-airport/">羽田空港</a><span class="price">2品</span></li><li><a href="/spot/isetan-shinjuku/">伊勢丹新宿店</a><span class="price">1品</span></li><li><a href="/spot/tokyu-foodshow-shibuya/">渋谷 東急フードショー</a><span class="price">2品</span></li><li><a href="/spot/tokyu-foodshow-edge/">東急フードショーエッジ</a><span class="price">1品</span></li><li><a href="/spot/shibuya-hikarie-shinqs/">渋谷ヒカリエ ShinQs</a><span class="price">1品</span></li><li><a href="/spot/suzumeya-ikebukuro/">すずめや</a><span class="price">1品</span></li></ul>
@@ -52,6 +57,7 @@
   <div class="formbox"><p>ここに載っていない限定みやげや、販売終了・価格の変更を知っていたら教えてください。確認してから掲載します。</p><a class="btn" href="https://forms.gle/PL3VDwr96cPR2YneA" target="_blank" rel="noopener">情報を送る ↗</a></div>
   <p>価格・販売状況は各ページの「最終確認日」時点の情報です。限定品は販売終了や価格改定が多いので、出かける前に各店の公式情報を確認してください。</p>
   <nav aria-label="フッター">
+    <a href="/#finder">条件で探す</a>
     <a href="/about/">このサイトについて</a>
     <a href="/privacy/">プライバシーポリシー</a>
   </nav>
