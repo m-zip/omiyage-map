@@ -52,7 +52,7 @@ function __jstDay() { return new Date(Date.now() + 9 * 3600 * 1000).getUTCDay();
     }).addTo(map);
     var bounds = [];
     d.points.forEach(function (p) {
-      var icon = L.divIcon({ className: "", html: '<div class="pin ' + p.city + '">' + p.n + "</div>", iconSize: [28, 28], iconAnchor: [14, 14] });
+      var icon = L.divIcon({ className: "", html: '<div class="pin ' + p.city + '">' + p.n + "</div>", iconSize: [22, 22], iconAnchor: [11, 11] });
       var m = L.marker([p.lat, p.lng], { icon: icon, title: p.name }).addTo(map);
       m.bindPopup('<a href="' + p.url + '">' + __esc(p.name) + "</a><br>" + p.count + I18N.items);
       bounds.push([p.lat, p.lng]);
