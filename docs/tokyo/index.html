@@ -11,7 +11,9 @@
 <meta property="og:title" content="東京23区の限定お土産マップ｜限定みやげ地図">
 <meta property="og:description" content="東京23区で、その店や駅でしか買えないお土産28品を買える場所ごとに地図で紹介。価格・日持ち付き。">
 <meta property="og:url" content="https://sokodake.com/tokyo/">
+
 <meta name="twitter:card" content="summary">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -24,10 +26,11 @@
   <a class="logo" href="/">限定<span>みやげ</span><span>地図</span></a>
   <nav class="site-nav" aria-label="サイト内">
     <a href="/tokyo/">東京23区</a><a href="/osaka/">大阪</a>
+    <a href="/station/">駅・街から</a>
+    <a href="/scene/">用途から</a>
     <a href="/chains/">地域限定チェーン</a>
     <a href="/#near">近くのお店</a>
-    <a href="/#finder">条件で探す</a>
-    <a href="/about/">このサイトについて</a>
+    <a href="/list/" class="nav-list">♡ 買い物リスト<span class="fav-count" hidden></span></a>
   </nav>
 </header>
 <main>
@@ -43,98 +46,130 @@
   <div class="spot-head"><span class="num">1</span><div>
     <h3><a href="/spot/gransta-tokyo/" style="color:inherit">グランスタ東京</a></h3>
     <p class="where">JR東京駅 改札内 ・ 千代田区丸の内1-9-1 ・ <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%B0%E3%83%A9%E3%83%B3%E3%82%B9%E3%82%BF%E6%9D%B1%E4%BA%AC" target="_blank" rel="noopener">Googleマップ ↗</a></p>
+    <p class="where">JR東京駅の改札内（入場券か乗車券が必要）</p>
+    <p class="hours"><span>営業：施設の営業時間に準じます</span></p>
   </div></div>
-  <ul class="items"><li><a href="/item/audrey-tokyo-box/">オードリー 東京限定BOX</a><span class="price">2,224円 / 12個</span><span class="sub"><span class="tag only">この店・この駅だけ</span> AUDREY ・ 日持ち 製造日より90日</span></li><li><a href="/item/fairycake-lemon/">ベイクドレモンケーキ</a><span class="price">1,800円</span><span class="sub"><span class="tag only">この店・この駅だけ</span> Fairycake Fair ・ 日持ち 製造日より7日</span></li><li><a href="/item/ukai-fours-secs/">フールセック・アソルティ缶 東京駅限定</a><span class="price">1,600円</span><span class="sub"><span class="tag only">この店・この駅だけ</span> アトリエうかい ・ 日持ち 製造日より30日</span></li><li><a href="/item/suica-penguin-cookie/">東京Suicaのペンギン クリームサンドクッキー</a><span class="price">972円 / 10枚</span><span class="sub"><span class="tag only">この店・この駅だけ</span> DOLCE FELICE ・ 日持ち 製造日より約180日</span></li><li><a href="/item/laduree-suica-macaron/">Suicaのペンギン マカロン 8個入</a><span class="price">4,914円 / 8個</span><span class="sub"><span class="tag only">この店・この駅だけ</span> ラデュレ ・ 日持ち 冷蔵4日</span></li><li><a href="/item/marcolini-galette/">ガレット ショコラ エピス</a><span class="price">3,996円 / 8枚</span><span class="sub"><span class="tag only">この店・この駅だけ</span> ピエール マルコリーニ ・ 日持ち 製造日より45日</span></li><li><a href="/item/kissakoi-brulee-tart/">クレームブリュレタルト</a><span class="price">950円 / 4個</span><span class="sub"><span class="tag only">この店・この駅だけ</span> 喫茶店に恋して。 ・ 日持ち 販売日含め20日以上</span></li><li><a href="/item/maple-mania-can/">メープルクッキー詰合せ缶</a><span class="price">2,500円 / 16枚</span><span class="sub"><span class="tag only">この店・この駅だけ</span> ザ・メープルマニア ・ 日持ち 製造日より300日</span></li><li><a href="/item/kanra-ekisha-monaka/">東京駅丸の内駅舎 手付最中</a><span class="price">1,651円 / 6個</span><span class="sub"><span class="tag only">この店・この駅だけ</span> 銀座甘楽 ・ 日持ち 販売日より30日以上</span></li><li><a href="/item/funabashiya-torori/">生くず餅 とろり</a><span class="price">630円</span><span class="sub"><span class="tag only">この店・この駅だけ</span> 船橋屋こよみ ・ 日持ち 製造日より1日</span></li></ul>
+  <ul class="items"><li><a href="/item/audrey-tokyo-box/">オードリー 東京限定BOX</a><span class="price">2,224円 / 12個</span><button type="button" class="fav" data-fav="audrey-tokyo-box" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> AUDREY ・ 日持ち 製造日より90日</span></li><li><a href="/item/fairycake-lemon/">ベイクドレモンケーキ</a><span class="price">1,800円</span><button type="button" class="fav" data-fav="fairycake-lemon" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> Fairycake Fair ・ 日持ち 製造日より7日</span></li><li><a href="/item/ukai-fours-secs/">フールセック・アソルティ缶 東京駅限定</a><span class="price">1,600円</span><button type="button" class="fav" data-fav="ukai-fours-secs" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> アトリエうかい ・ 日持ち 製造日より30日</span></li><li><a href="/item/suica-penguin-cookie/">東京Suicaのペンギン クリームサンドクッキー</a><span class="price">972円 / 10枚</span><button type="button" class="fav" data-fav="suica-penguin-cookie" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> DOLCE FELICE ・ 日持ち 製造日より約180日</span></li><li><a href="/item/laduree-suica-macaron/">Suicaのペンギン マカロン 8個入</a><span class="price">4,914円 / 8個</span><button type="button" class="fav" data-fav="laduree-suica-macaron" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> ラデュレ ・ 日持ち 冷蔵4日</span></li><li><a href="/item/marcolini-galette/">ガレット ショコラ エピス</a><span class="price">3,996円 / 8枚</span><button type="button" class="fav" data-fav="marcolini-galette" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> ピエール マルコリーニ ・ 日持ち 製造日より45日</span></li><li><a href="/item/kissakoi-brulee-tart/">クレームブリュレタルト</a><span class="price">950円 / 4個</span><button type="button" class="fav" data-fav="kissakoi-brulee-tart" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> 喫茶店に恋して。 ・ 日持ち 販売日含め20日以上</span></li><li><a href="/item/maple-mania-can/">メープルクッキー詰合せ缶</a><span class="price">2,500円 / 16枚</span><button type="button" class="fav" data-fav="maple-mania-can" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> ザ・メープルマニア ・ 日持ち 製造日より300日</span></li><li><a href="/item/kanra-ekisha-monaka/">東京駅丸の内駅舎 手付最中</a><span class="price">1,651円 / 6個</span><button type="button" class="fav" data-fav="kanra-ekisha-monaka" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> 銀座甘楽 ・ 日持ち 販売日より30日以上</span></li><li><a href="/item/funabashiya-torori/">生くず餅 とろり</a><span class="price">630円</span><button type="button" class="fav" data-fav="funabashiya-torori" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> 船橋屋こよみ ・ 日持ち 製造日より1日</span></li></ul>
 </article><article class="spot c-tokyo" id="asakusa-kameju">
   <div class="spot-head"><span class="num">2</span><div>
     <h3><a href="/spot/asakusa-kameju/" style="color:inherit">浅草雷門 亀十</a></h3>
     <p class="where">浅草 ・ 台東区雷門2-18-11 ・ <a href="https://www.google.com/maps/search/?api=1&query=%E6%B5%85%E8%8D%89%E9%9B%B7%E9%96%80%20%E4%BA%80%E5%8D%81" target="_blank" rel="noopener">Googleマップ ↗</a></p>
+    
+    <p class="hours"><span>営業：営業時間・定休日は来店前に確認してください</span></p>
   </div></div>
-  <ul class="items"><li><a href="/item/kameju-dorayaki/">どら焼（黒あん・白あん）</a><span class="price">1個 約360〜430円</span><span class="sub"><span class="tag only">この店・この駅だけ</span> 浅草雷門 亀十 ・ 日持ち 数日（店頭で確認）</span></li></ul>
+  <ul class="items"><li><a href="/item/kameju-dorayaki/">どら焼（黒あん・白あん）</a><span class="price">1個 約360〜430円</span><button type="button" class="fav" data-fav="kameju-dorayaki" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> 浅草雷門 亀十 ・ 日持ち 数日（店頭で確認）</span></li></ul>
 </article><article class="spot c-tokyo" id="funawa-honten">
   <div class="spot-head"><span class="num">3</span><div>
     <h3><a href="/spot/funawa-honten/" style="color:inherit">舟和 本店</a></h3>
     <p class="where">浅草 ・ 台東区浅草 ・ <a href="https://www.google.com/maps/search/?api=1&query=%E8%88%9F%E5%92%8C%20%E6%9C%AC%E5%BA%97%20%E6%B5%85%E8%8D%89" target="_blank" rel="noopener">Googleマップ ↗</a></p>
+    
+    <p class="hours"><span>営業：営業時間・定休日は来店前に確認してください</span></p>
   </div></div>
-  <ul class="items"><li><a href="/item/funawa-imoyokan/">芋ようかん</a><span class="price">価格は店頭で</span><span class="sub"><span class="tag meibutsu">地元の名物</span> 舟和 ・ 日持ち 短め（店頭で確認）</span></li><li><a href="/item/funawa-ankodama/">あんこ玉</a><span class="price">価格は店頭で</span><span class="sub"><span class="tag meibutsu">地元の名物</span> 舟和 ・ 日持ち 短め（店頭で確認）</span></li></ul>
+  <ul class="items"><li><a href="/item/funawa-imoyokan/">芋ようかん</a><span class="price">価格は店頭で</span><button type="button" class="fav" data-fav="funawa-imoyokan" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag meibutsu">地元の名物</span> 舟和 ・ 日持ち 短め（店頭で確認）</span></li><li><a href="/item/funawa-ankodama/">あんこ玉</a><span class="price">価格は店頭で</span><button type="button" class="fav" data-fav="funawa-ankodama" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag meibutsu">地元の名物</span> 舟和 ・ 日持ち 短め（店頭で確認）</span></li></ul>
 </article><article class="spot c-tokyo" id="shigemori-eishindo">
   <div class="spot-head"><span class="num">4</span><div>
     <h3><a href="/spot/shigemori-eishindo/" style="color:inherit">重盛永信堂</a></h3>
     <p class="where">人形町 ・ 中央区日本橋人形町2-1-1 ・ <a href="https://www.google.com/maps/search/?api=1&query=%E9%87%8D%E7%9B%9B%E6%B0%B8%E4%BF%A1%E5%A0%82%20%E4%BA%BA%E5%BD%A2%E7%94%BA" target="_blank" rel="noopener">Googleマップ ↗</a></p>
+    <p class="where">地下鉄人形町駅からすぐ</p>
+    <p class="hours"><span>営業：営業時間・定休日は来店前に確認してください</span></p>
   </div></div>
-  <ul class="items"><li><a href="/item/shigemori-ningyoyaki/">人形焼</a><span class="price">1個 130円</span><span class="sub"><span class="tag only">この店・この駅だけ</span> 重盛永信堂 ・ 日持ち 数日（店頭で確認）</span></li></ul>
+  <ul class="items"><li><a href="/item/shigemori-ningyoyaki/">人形焼</a><span class="price">1個 130円</span><button type="button" class="fav" data-fav="shigemori-ningyoyaki" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> 重盛永信堂 ・ 日持ち 数日（店頭で確認）</span></li></ul>
 </article><article class="spot c-tokyo" id="chibaya-asakusa">
   <div class="spot-head"><span class="num">5</span><div>
     <h3><a href="/spot/chibaya-asakusa/" style="color:inherit">千葉屋</a></h3>
     <p class="where">浅草 ・ 台東区浅草3-9-10 ・ <a href="https://www.google.com/maps/search/?api=1&query=%E5%8D%83%E8%91%89%E5%B1%8B%20%E5%A4%A7%E5%AD%A6%E8%8A%8B%20%E6%B5%85%E8%8D%89" target="_blank" rel="noopener">Googleマップ ↗</a></p>
+    
+    <p class="hours"><span>営業：営業時間は来店前に確認</span><span>定休日：火曜</span><span class="closed-badge" data-closed="[2]" hidden></span></p>
   </div></div>
-  <ul class="items"><li><a href="/item/chibaya-daigakuimo/">大学芋</a><span class="price">400g 760円</span><span class="sub"><span class="tag only">この店・この駅だけ</span> 千葉屋 ・ 日持ち 当日中がおすすめ（店頭で確認）</span></li></ul>
+  <ul class="items"><li><a href="/item/chibaya-daigakuimo/">大学芋</a><span class="price">400g 760円</span><button type="button" class="fav" data-fav="chibaya-daigakuimo" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> 千葉屋 ・ 日持ち 当日中がおすすめ（店頭で確認）</span></li></ul>
 </article><article class="spot c-tokyo" id="matsuya-ginza">
   <div class="spot-head"><span class="num">6</span><div>
     <h3><a href="/spot/matsuya-ginza/" style="color:inherit">松屋銀座</a></h3>
     <p class="where">銀座 ・ 中央区銀座3-6-1 ・ <a href="https://www.google.com/maps/search/?api=1&query=%E6%9D%BE%E5%B1%8B%E9%8A%80%E5%BA%A7%20%E3%83%9F%E3%83%AB%E3%83%95%E3%82%A3%E3%83%A6%20%E3%83%A1%E3%82%BE%E3%83%B3%20%E3%83%95%E3%83%A9%E3%83%B3%E3%82%BB" target="_blank" rel="noopener">Googleマップ ↗</a></p>
+    <p class="where">地下鉄銀座駅に直結</p>
+    <p class="hours"><span>営業：施設の営業時間に準じます</span></p>
   </div></div>
-  <ul class="items"><li><a href="/item/millefeuille-specialite/">ミルフィユ スペシャリテ</a><span class="price">1,512円 / 4個</span><span class="sub"><span class="tag only">この店・この駅だけ</span> MILLE-FEUILLE MAISON FRANCAIS ・ 日持ち 製造日から30日</span></li></ul>
+  <ul class="items"><li><a href="/item/millefeuille-specialite/">ミルフィユ スペシャリテ</a><span class="price">1,512円 / 4個</span><button type="button" class="fav" data-fav="millefeuille-specialite" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> MILLE-FEUILLE MAISON FRANCAIS ・ 日持ち 製造日から30日</span></li></ul>
 </article><article class="spot c-tokyo" id="ginza-tachibana">
   <div class="spot-head"><span class="num">7</span><div>
     <h3><a href="/spot/ginza-tachibana/" style="color:inherit">銀座たちばな</a></h3>
     <p class="where">銀座 ・ 中央区銀座8-7-19 江安ビル1階 ・ <a href="https://www.google.com/maps/search/?api=1&query=%E9%8A%80%E5%BA%A7%E3%81%9F%E3%81%A1%E3%81%B0%E3%81%AA%20%E3%81%8B%E3%82%8A%E3%82%93%E3%81%A8%E3%81%86" target="_blank" rel="noopener">Googleマップ ↗</a></p>
+    
+    <p class="hours"><span>営業：平日 11:00〜16:30／土曜 11:00〜15:00</span><span>定休日：日曜・祝日</span><span class="closed-badge" data-closed="[0]" hidden></span></p>
   </div></div>
-  <ul class="items"><li><a href="/item/tachibana-karinto/">かりんとう（さえだ・ころ）</a><span class="price">価格は店頭で</span><span class="sub"><span class="tag only">この店・この駅だけ</span> 銀座たちばな ・ 日持ち 購入日から約2か月</span></li></ul>
+  <ul class="items"><li><a href="/item/tachibana-karinto/">かりんとう（さえだ・ころ）</a><span class="price">価格は店頭で</span><button type="button" class="fav" data-fav="tachibana-karinto" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> 銀座たちばな ・ 日持ち 購入日から約2か月</span></li></ul>
 </article><article class="spot c-tokyo" id="ginza-kuya">
   <div class="spot-head"><span class="num">8</span><div>
     <h3><a href="/spot/ginza-kuya/" style="color:inherit">空也</a></h3>
     <p class="where">銀座 ・ 中央区銀座6-7-19 ・ <a href="https://www.google.com/maps/search/?api=1&query=%E7%A9%BA%E4%B9%9F%20%E9%8A%80%E5%BA%A7%20%E3%82%82%E3%81%AA%E3%81%8B" target="_blank" rel="noopener">Googleマップ ↗</a></p>
+    
+    <p class="hours"><span>営業：平日 10:00〜17:00／土曜 10:00〜16:00</span><span>定休日：日曜・祝日</span><span class="closed-badge" data-closed="[0]" hidden></span></p>
   </div></div>
-  <ul class="items"><li><a href="/item/kuya-monaka/">空也もなか</a><span class="price">1,200円 / 10個（化粧箱1,300円）</span><span class="sub"><span class="tag only">この店・この駅だけ</span> 空也 ・ 日持ち 製造から約1週間</span></li></ul>
+  <ul class="items"><li><a href="/item/kuya-monaka/">空也もなか</a><span class="price">1,200円 / 10個（化粧箱1,300円）</span><button type="button" class="fav" data-fav="kuya-monaka" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> 空也 ・ 日持ち 製造から約1週間</span></li></ul>
 </article><article class="spot c-tokyo" id="ueno-usagiya">
   <div class="spot-head"><span class="num">9</span><div>
     <h3><a href="/spot/ueno-usagiya/" style="color:inherit">うさぎや</a></h3>
     <p class="where">上野 ・ 台東区上野1-10-10 ・ <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%86%E3%81%95%E3%81%8E%E3%82%84%20%E4%B8%8A%E9%87%8E%20%E3%81%A9%E3%82%89%E3%82%84%E3%81%8D" target="_blank" rel="noopener">Googleマップ ↗</a></p>
+    <p class="where">JR御徒町駅・地下鉄上野広小路駅の近く</p>
+    <p class="hours"><span>営業：9:00〜18:00</span><span>定休日：水曜</span><span class="closed-badge" data-closed="[3]" hidden></span></p>
   </div></div>
-  <ul class="items"><li><a href="/item/usagiya-dorayaki/">どらやき</a><span class="price">1個 270円</span><span class="sub"><span class="tag only">この店・この駅だけ</span> うさぎや ・ 日持ち 購入翌日まで</span></li></ul>
+  <ul class="items"><li><a href="/item/usagiya-dorayaki/">どらやき</a><span class="price">1個 270円</span><button type="button" class="fav" data-fav="usagiya-dorayaki" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> うさぎや ・ 日持ち 購入翌日まで</span></li></ul>
 </article><article class="spot c-tokyo" id="haneda-airport">
   <div class="spot-head"><span class="num">10</span><div>
     <h3><a href="/spot/haneda-airport/" style="color:inherit">羽田空港</a></h3>
     <p class="where">国内線 第1・第2ターミナル ・ 大田区羽田空港 ・ <a href="https://www.google.com/maps/search/?api=1&query=%E7%BE%BD%E7%94%B0%E7%A9%BA%E6%B8%AF%20%E7%AC%AC1%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB" target="_blank" rel="noopener">Googleマップ ↗</a></p>
+    <p class="where">保安検査場の外の売り場は誰でも利用できる</p>
+    <p class="hours"><span>営業：施設の営業時間に準じます</span></p>
   </div></div>
-  <ul class="items"><li><a href="/item/hanegumo-cheese/">羽雲（プレミアムチーズ）</a><span class="price">1,620円 / 5個（単品324円）</span><span class="sub"><span class="tag only">この店・この駅だけ</span> 叶 匠壽庵 ・ 日持ち 製造日から36日</span></li><li><a href="/item/butter-itoko-haneda/">バターのいとこ 羽田空港限定 ご当地BOX</a><span class="price">価格は店頭で</span><span class="sub"><span class="tag only">この店・この駅だけ</span> GOOD NEWS</span></li></ul>
+  <ul class="items"><li><a href="/item/hanegumo-cheese/">羽雲（プレミアムチーズ）</a><span class="price">1,620円 / 5個（単品324円）</span><button type="button" class="fav" data-fav="hanegumo-cheese" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> 叶 匠壽庵 ・ 日持ち 製造日から36日</span></li><li><a href="/item/butter-itoko-haneda/">バターのいとこ 羽田空港限定 ご当地BOX</a><span class="price">価格は店頭で</span><button type="button" class="fav" data-fav="butter-itoko-haneda" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> GOOD NEWS</span></li></ul>
 </article><article class="spot c-tokyo" id="isetan-shinjuku">
   <div class="spot-head"><span class="num">11</span><div>
     <h3><a href="/spot/isetan-shinjuku/" style="color:inherit">伊勢丹新宿店</a></h3>
     <p class="where">新宿 ・ 新宿区新宿3-14-1 ・ <a href="https://www.google.com/maps/search/?api=1&query=%E4%BC%8A%E5%8B%A2%E4%B8%B9%E6%96%B0%E5%AE%BF%E5%BA%97" target="_blank" rel="noopener">Googleマップ ↗</a></p>
+    <p class="where">地下鉄新宿三丁目駅に直結</p>
+    <p class="hours"><span>営業：施設の営業時間に準じます</span></p>
   </div></div>
-  <ul class="items"><li><a href="/item/fika-hallongrottor/">ハッロングロットル</a><span class="price">1,188円</span><span class="sub"><span class="tag only">この店・この駅だけ</span> Fika ・ 日持ち 45日</span></li></ul>
+  <ul class="items"><li><a href="/item/fika-hallongrottor/">ハッロングロットル</a><span class="price">1,188円</span><button type="button" class="fav" data-fav="fika-hallongrottor" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> Fika ・ 日持ち 45日</span></li></ul>
 </article><article class="spot c-tokyo" id="tokyu-foodshow-shibuya">
   <div class="spot-head"><span class="num">12</span><div>
     <h3><a href="/spot/tokyu-foodshow-shibuya/" style="color:inherit">渋谷 東急フードショー</a></h3>
     <p class="where">渋谷 ・ 渋谷区道玄坂1-12-1 渋谷マークシティ1階 ・ <a href="https://www.google.com/maps/search/?api=1&query=%E6%B8%8B%E8%B0%B7%20%E6%9D%B1%E6%80%A5%E3%83%95%E3%83%BC%E3%83%89%E3%82%B7%E3%83%A7%E3%83%BC" target="_blank" rel="noopener">Googleマップ ↗</a></p>
+    <p class="where">渋谷駅に直結</p>
+    <p class="hours"><span>営業：施設の営業時間に準じます</span></p>
   </div></div>
-  <ul class="items"><li><a href="/item/bankaku-shibuya-box/">ゆかり詰合せ箱（渋谷限定BOX）</a><span class="price">1,383円 / ゆかり8枚入×2袋</span><span class="sub"><span class="tag only">この店・この駅だけ</span> 坂角総本舖 ・ 日持ち 常温で日持ちする</span></li><li><a href="/item/wanko-canele/">渋谷わんこカヌレ</a><span class="price">1個 360円</span><span class="sub"><span class="tag only">この店・この駅だけ</span> 立町カヌレ</span></li></ul>
+  <ul class="items"><li><a href="/item/bankaku-shibuya-box/">ゆかり詰合せ箱（渋谷限定BOX）</a><span class="price">1,383円 / ゆかり8枚入×2袋</span><button type="button" class="fav" data-fav="bankaku-shibuya-box" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> 坂角総本舖 ・ 日持ち 常温で日持ちする</span></li><li><a href="/item/wanko-canele/">渋谷わんこカヌレ</a><span class="price">1個 360円</span><button type="button" class="fav" data-fav="wanko-canele" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> 立町カヌレ</span></li></ul>
 </article><article class="spot c-tokyo" id="tokyu-foodshow-edge">
   <div class="spot-head"><span class="num">13</span><div>
     <h3><a href="/spot/tokyu-foodshow-edge/" style="color:inherit">東急フードショーエッジ</a></h3>
     <p class="where">渋谷 ・ 渋谷区渋谷2-24-12 渋谷スクランブルスクエア1階 ・ <a href="https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E6%80%A5%E3%83%95%E3%83%BC%E3%83%89%E3%82%B7%E3%83%A7%E3%83%BC%E3%82%A8%E3%83%83%E3%82%B8" target="_blank" rel="noopener">Googleマップ ↗</a></p>
+    <p class="where">渋谷駅に直結</p>
+    <p class="hours"><span>営業：施設の営業時間に準じます</span></p>
   </div></div>
-  <ul class="items"><li><a href="/item/mels-shibuya-box/">メルメル 渋谷限定ボックス</a><span class="price">1,050円 / 4枚</span><span class="sub"><span class="tag only">この店・この駅だけ</span> Mels CARAMEL WORKS ・ 日持ち 常温で日持ちする</span></li></ul>
+  <ul class="items"><li><a href="/item/mels-shibuya-box/">メルメル 渋谷限定ボックス</a><span class="price">1,050円 / 4枚</span><button type="button" class="fav" data-fav="mels-shibuya-box" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> Mels CARAMEL WORKS ・ 日持ち 常温で日持ちする</span></li></ul>
 </article><article class="spot c-tokyo" id="shibuya-hikarie-shinqs">
   <div class="spot-head"><span class="num">14</span><div>
     <h3><a href="/spot/shibuya-hikarie-shinqs/" style="color:inherit">渋谷ヒカリエ ShinQs</a></h3>
     <p class="where">渋谷 ・ 渋谷区渋谷2-21-1 渋谷ヒカリエ ・ <a href="https://www.google.com/maps/search/?api=1&query=%E6%B8%8B%E8%B0%B7%E3%83%92%E3%82%AB%E3%83%AA%E3%82%A8%20ShinQs%20%E6%9D%B1%E6%A8%AA%E3%81%AE%E3%82%8C%E3%82%93%E8%A1%97" target="_blank" rel="noopener">Googleマップ ↗</a></p>
+    <p class="where">渋谷駅に直結</p>
+    <p class="hours"><span>営業：施設の営業時間に準じます</span></p>
   </div></div>
-  <ul class="items"><li><a href="/item/robuchon-hikarie-petit/">ヒカリエ プチ</a><span class="price">3,201円 / 8個</span><span class="sub"><span class="tag only">この店・この駅だけ</span> ル パン ドゥ ジョエル・ロブション ・ 日持ち 常温で日持ちする</span></li></ul>
+  <ul class="items"><li><a href="/item/robuchon-hikarie-petit/">ヒカリエ プチ</a><span class="price">3,201円 / 8個</span><button type="button" class="fav" data-fav="robuchon-hikarie-petit" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> ル パン ドゥ ジョエル・ロブション ・ 日持ち 常温で日持ちする</span></li></ul>
 </article><article class="spot c-tokyo" id="seibu-ikebukuro">
   <div class="spot-head"><span class="num">15</span><div>
     <h3><a href="/spot/seibu-ikebukuro/" style="color:inherit">西武池袋本店</a></h3>
     <p class="where">池袋 ・ 豊島区南池袋1-28-1 ・ <a href="https://www.google.com/maps/search/?api=1&query=%E8%A5%BF%E6%AD%A6%E6%B1%A0%E8%A2%8B%E6%9C%AC%E5%BA%97" target="_blank" rel="noopener">Googleマップ ↗</a></p>
+    <p class="where">池袋駅に直結</p>
+    <p class="hours"><span>営業：施設の営業時間に準じます</span></p>
   </div></div>
-  <ul class="items"><li><a href="/item/bombe-echire/">ボンブ・エシレ</a><span class="price">1個 540円</span><span class="sub"><span class="tag only">この店・この駅だけ</span> エシレ・パティスリー オ ブール ・ 日持ち 購入日含め3日</span></li></ul>
+  <ul class="items"><li><a href="/item/bombe-echire/">ボンブ・エシレ</a><span class="price">1個 540円</span><button type="button" class="fav" data-fav="bombe-echire" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> エシレ・パティスリー オ ブール ・ 日持ち 購入日含め3日</span></li></ul>
 </article><article class="spot c-tokyo" id="suzumeya-ikebukuro">
   <div class="spot-head"><span class="num">16</span><div>
     <h3><a href="/spot/suzumeya-ikebukuro/" style="color:inherit">すずめや</a></h3>
     <p class="where">池袋 ・ 豊島区南池袋2-18-5 ・ <a href="https://www.google.com/maps/search/?api=1&query=%E3%81%99%E3%81%9A%E3%82%81%E3%82%84%20%E6%B1%A0%E8%A2%8B%20%E3%81%A9%E3%82%89%E3%82%84%E3%81%8D" target="_blank" rel="noopener">Googleマップ ↗</a></p>
+    <p class="where">池袋駅東口から徒歩10分ほど</p>
+    <p class="hours"><span>営業：営業時間・定休日は来店前に確認してください</span></p>
   </div></div>
-  <ul class="items"><li><a href="/item/suzumeya-dorayaki/">どらやき</a><span class="price">1個 250円（6個入1,500円）</span><span class="sub"><span class="tag only">この店・この駅だけ</span> すずめや ・ 日持ち 翌日まで</span></li></ul>
+  <ul class="items"><li><a href="/item/suzumeya-dorayaki/">どらやき</a><span class="price">1個 250円（6個入1,500円）</span><button type="button" class="fav" data-fav="suzumeya-dorayaki" aria-pressed="false" aria-label="買い物リストに入れる">♡</button><span class="sub"><span class="tag only">この店・この駅だけ</span> すずめや ・ 日持ち 翌日まで</span></li></ul>
 </article></section>
 </div>
 <aside class="aff"><h2>東京に泊まるなら <span class="tag pr">PR</span></h2><ul><li><a href="https://hb.afl.rakuten.co.jp/hgc/59366417.f2d78d96.59366418.c0bac502/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Franking%2Ftokyo%2FA_0007_0_0_0_0.html&amp;m=https%3A%2F%2Ftravel.rakuten.co.jp%2Franking%2Ftokyo%2FA_0007_0_0_0_0.html" rel="sponsored noopener" target="_blank">楽天トラベル：東京駅・銀座・秋葉原エリアの人気ホテルランキング</a></li></ul></aside>
@@ -144,6 +179,7 @@
   <div class="formbox"><p>ここに載っていない限定みやげや、販売終了・価格の変更を知っていたら教えてください。確認してから掲載します。</p><a class="btn" href="https://forms.gle/PL3VDwr96cPR2YneA" target="_blank" rel="noopener">情報を送る ↗</a></div>
   <p>価格・販売状況は各ページの「最終確認日」時点の情報です。限定品は販売終了や価格改定が多いので、出かける前に各店の公式情報を確認してください。</p>
   <nav aria-label="フッター">
+    <a href="/#finder">条件で探す</a>
     <a href="/about/">このサイトについて</a>
     <a href="/privacy/">プライバシーポリシー</a>
   </nav>

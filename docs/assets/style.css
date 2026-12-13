@@ -124,3 +124,37 @@ h3{font-size:17px;line-height:1.4;margin:0}
 .near-list .card{height:100%}
 .dist{font-family:var(--f-mono);font-size:14px;font-variant-numeric:tabular-nums;color:var(--ink)}
 .me-pin{width:18px;height:18px;border-radius:50%;background:#2a7de1;border:3px solid #fff;box-shadow:0 0 0 6px rgba(42,125,225,.25)}
+/* 用途・駅のチップ */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip-link{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;border:1px solid var(--rule);background:var(--surface);color:var(--ink);text-decoration:none;font-weight:500;font-size:14px}
+.chip-link span{font-family:var(--f-mono);font-size:12px;color:var(--muted)}
+.chip-link:hover,.chip-link.on{border-color:var(--ink)}
+.chip-link.on{background:var(--ink);color:var(--paper)} .chip-link.on span{color:var(--paper)}
+.hub-group{display:grid;gap:8px} .hub-group+.hub-group{margin-top:12px}
+.hub-group h3{font-size:14px;color:var(--accent);letter-spacing:.06em}
+/* 営業時間 */
+.hours{display:flex;flex-wrap:wrap;gap:4px 12px;margin:2px 0 0;font-size:13px;color:var(--muted)}
+.closed-badge{font-weight:700;color:var(--only);background:var(--only-bg);border-radius:4px;padding:0 8px}
+.stale{display:block;margin-top:4px;font-size:13px;color:var(--only)}
+.btn-row{display:flex;flex-wrap:wrap;gap:8px}
+/* ♡ */
+.card-wrap{position:relative;min-width:0}
+.card-wrap .card{height:100%;padding-right:48px}
+.fav{font:inherit;font-size:18px;line-height:1;width:36px;height:36px;border-radius:50%;border:1px solid var(--rule);background:var(--surface);color:var(--only);cursor:pointer;display:inline-grid;place-items:center}
+.fav[aria-pressed="true"]{background:var(--only-bg);border-color:var(--only)}
+.card-wrap .fav{position:absolute;top:10px;right:10px}
+.items li{grid-template-columns:1fr auto auto;align-items:center}
+.items li .fav{width:30px;height:30px;font-size:15px}
+.fav.big{width:auto;height:auto;border-radius:999px;padding:9px 18px;font-size:15px;font-weight:700}
+.nav-list{color:var(--only)!important}
+/* 写真 */
+.thumb{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;max-width:100%;height:auto}
+.photo{margin:0;max-width:640px}
+.photo img{width:100%;height:auto;border-radius:12px;display:block}
+.photo figcaption{font-size:12px;color:var(--muted);margin-top:4px}
+/* お店の中の商品リスト：名前を広く、価格は名前の下に */
+.items li{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"name fav" "price fav" "sub sub";align-items:start;column-gap:12px}
+.items li > a{grid-area:name;min-width:0}
+.items li > .price{grid-area:price;text-align:left}
+.items li > .fav{grid-area:fav;align-self:center}
+.items li > .sub{grid-area:sub}

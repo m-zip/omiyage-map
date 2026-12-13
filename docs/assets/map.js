@@ -119,3 +119,86 @@
     }, { enableHighAccuracy: false, timeout: 15000, maximumAge: 300000 });
   });
 })();
+
+// ---- 共通の小物 ----
+function __esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+function __jstDay() { return new Date(Date.now() + 9 * 3600 * 1000).getUTCDay(); }
+
+// 定休日の目印（日本時間の曜日で判定）
+(function () {
+  var W = "日月火水木金土", today = __jstDay();
+  document.querySelectorAll(".closed-badge").forEach(function (el) {
+    var closed = [];
+    try { closed = JSON.parse(el.dataset.closed || "[]"); } catch (e) {}
+    if (closed.indexOf(today) >= 0) { el.textContent = "今日（" + W[today] + "曜）は定休日"; el.hidden = false; }
+  });
+})();
+
+// 半年以上前の情報に注意を出す
+(function () {
+  document.querySelectorAll(".stale[data-checked]").forEach(function (el) {
+    var t = Date.parse(el.dataset.checked);
+    if (!isNaN(t) && Date.now() - t > 182 * 24 * 3600 * 1000) el.hidden = false;
+  });
+})();
+
+// 買い物リスト（この端末のブラウザにだけ保存）
+var Favs = (function () {
+  var KEY = "favs";
+  function read() { try { var v = JSON.parse(localStorage.getItem(KEY) || "[]"); return Array.isArray(v) ? v : []; } catch (e) { return []; } }
+  function write(v) { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch (e) {} }
+  var list = read();
+  function has(id) { return list.indexOf(id) >= 0; }
+  function paint() {
+    document.querySelectorAll("[data-fav]").forEach(function (b) {
+      var on = has(b.dataset.fav);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+      b.setAttribute("aria-label", on ? "買い物リストから外す" : "買い物リストに入れる");
+      b.textContent = b.classList.contains("big") ? (on ? "♥ 買い物リストに入っています" : "♡ 買い物リストに入れる") : (on ? "♥" : "♡");
+    });
+    document.querySelectorAll(".fav-count").forEach(function (c) { c.textContent = list.length ? "（" + list.length + "）" : ""; c.hidden = !list.length; });
+  }
+  function toggle(id) { list = has(id) ? list.filter(function (x) { return x !== id; }) : list.concat([id]); write(list); paint(); if (window.__renderFavList) window.__renderFavList(); }
+  document.addEventListener("click", function (ev) {
+    var b = ev.target.closest && ev.target.closest("[data-fav]");
+    if (!b) return;
+    ev.preventDefault(); toggle(b.dataset.fav);
+  });
+  paint();
+  return { get: function () { return list.slice(); }, clear: function () { list = []; write(list); paint(); }, paint: paint };
+})();
+
+// 買い物リストのページ
+(function () {
+  var box = document.getElementById("fav-list"), src = document.getElementById("fav-data"), clear = document.getElementById("fav-clear");
+  if (!box || !src) return;
+  var all = JSON.parse(src.textContent), byId = {};
+  all.forEach(function (it) { byId[it.id] = it; });
+  var W = "日月火水木金土", today = __jstDay();
+  function render() {
+    var ids = Favs.get().filter(function (id) { return byId[id]; });
+    clear.hidden = !ids.length;
+    if (!ids.length) { box.innerHTML = '<p class="result-count">リストはまだ空です。気になるお土産の♡を押すと、ここに追加されます。</p>'; return; }
+    var groups = {}, order = [];
+    ids.forEach(function (id) { var it = byId[id]; if (!groups[it.spotId]) { groups[it.spotId] = []; order.push(it.spotId); } groups[it.spotId].push(it); });
+    box.innerHTML = '<p class="result-count">' + ids.length + "品 ・ " + order.length + "か所</p>" + order.map(function (sid) {
+      var its = groups[sid], s = its[0], closedToday = (s.closed || []).indexOf(today) >= 0;
+      return '<article class="spot c-' + s.city + '"><div class="spot-head"><div><h3><a href="' + s.spotUrl + '" style="color:inherit">' + __esc(s.spot) + "</a></h3>" +
+        '<p class="where">営業：' + __esc(s.hours) + ' ・ <a href="' + s.gmaps + '" target="_blank" rel="noopener">Googleマップ ↗</a></p>' +
+        (closedToday ? '<p class="hours"><span class="closed-badge">今日（' + W[today] + "曜）は定休日</span></p>" : "") + "</div></div>" +
+        '<ul class="items">' + its.map(function (it) {
+          return '<li><a href="' + it.url + '">' + __esc(it.name) + '</a><span class="price">' + __esc(it.price || "価格は店頭で") + "</span>" +
+            '<button type="button" class="fav" data-fav="' + it.id + '">♥</button>' +
+            '<span class="sub">' + (it.keep ? "日持ち " + __esc(it.keep) : "") + "</span></li>";
+        }).join("") + "</ul></article>";
+    }).join("");
+    Favs.paint();
+  }
+  window.__renderFavList = render;
+  var armed = false;
+  clear.addEventListener("click", function () {
+    if (!armed) { armed = true; clear.textContent = "もう一度押すと全部消えます"; setTimeout(function () { armed = false; clear.textContent = "リストを空にする"; }, 4000); return; }
+    armed = false; clear.textContent = "リストを空にする"; Favs.clear(); render();
+  });
+  render();
+})();

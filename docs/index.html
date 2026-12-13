@@ -11,7 +11,9 @@
 <meta property="og:title" content="限定みやげ地図｜東京・大阪の駅限定・店舗限定お土産マップ">
 <meta property="og:description" content="東京駅・浅草・梅田・なんば・新大阪で、その店や駅でしか買えないお土産を地図で探せます。日持ち・予算・個包装で絞り込み可能。">
 <meta property="og:url" content="https://sokodake.com/">
+
 <meta name="twitter:card" content="summary">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -24,10 +26,11 @@
   <a class="logo" href="/">限定<span>みやげ</span><span>地図</span></a>
   <nav class="site-nav" aria-label="サイト内">
     <a href="/tokyo/">東京23区</a><a href="/osaka/">大阪</a>
+    <a href="/station/">駅・街から</a>
+    <a href="/scene/">用途から</a>
     <a href="/chains/">地域限定チェーン</a>
     <a href="/#near">近くのお店</a>
-    <a href="/#finder">条件で探す</a>
-    <a href="/about/">このサイトについて</a>
+    <a href="/list/" class="nav-list">♡ 買い物リスト<span class="fav-count" hidden></span></a>
   </nav>
 </header>
 <main>
@@ -38,7 +41,9 @@
   <p class="lead">駅の改札内、百貨店の1店舗、老舗の本店。「ここでしか買えない」お土産を、買える場所ごとにまとめています。日持ちや予算でも絞り込めます。</p>
 </section>
 <section class="section"><div class="map" data-map="map-all" role="region" aria-label="地図"></div><script type="application/json" id="map-all">{"points": [{"n": "", "name": "グランスタ東京", "lat": 35.6812, "lng": 139.7671, "city": "tokyo", "url": "/spot/gransta-tokyo/", "count": 10}, {"n": "", "name": "浅草雷門 亀十", "lat": 35.7107, "lng": 139.7967, "city": "tokyo", "url": "/spot/asakusa-kameju/", "count": 1}, {"n": "", "name": "舟和 本店", "lat": 35.7116, "lng": 139.7952, "city": "tokyo", "url": "/spot/funawa-honten/", "count": 2}, {"n": "", "name": "重盛永信堂", "lat": 35.6862, "lng": 139.7826, "city": "tokyo", "url": "/spot/shigemori-eishindo/", "count": 1}, {"n": "", "name": "千葉屋", "lat": 35.7193, "lng": 139.7961, "city": "tokyo", "url": "/spot/chibaya-asakusa/", "count": 1}, {"n": "", "name": "松屋銀座", "lat": 35.672, "lng": 139.7672, "city": "tokyo", "url": "/spot/matsuya-ginza/", "count": 1}, {"n": "", "name": "銀座たちばな", "lat": 35.6686, "lng": 139.7604, "city": "tokyo", "url": "/spot/ginza-tachibana/", "count": 1}, {"n": "", "name": "空也", "lat": 35.6704, "lng": 139.7621, "city": "tokyo", "url": "/spot/ginza-kuya/", "count": 1}, {"n": "", "name": "うさぎや", "lat": 35.7083, "lng": 139.7728, "city": "tokyo", "url": "/spot/ueno-usagiya/", "count": 1}, {"n": "", "name": "羽田空港", "lat": 35.5494, "lng": 139.7798, "city": "tokyo", "url": "/spot/haneda-airport/", "count": 2}, {"n": "", "name": "伊勢丹新宿店", "lat": 35.6917, "lng": 139.7045, "city": "tokyo", "url": "/spot/isetan-shinjuku/", "count": 1}, {"n": "", "name": "渋谷 東急フードショー", "lat": 35.6585, "lng": 139.6995, "city": "tokyo", "url": "/spot/tokyu-foodshow-shibuya/", "count": 2}, {"n": "", "name": "東急フードショーエッジ", "lat": 35.6584, "lng": 139.7022, "city": "tokyo", "url": "/spot/tokyu-foodshow-edge/", "count": 1}, {"n": "", "name": "渋谷ヒカリエ ShinQs", "lat": 35.659, "lng": 139.7036, "city": "tokyo", "url": "/spot/shibuya-hikarie-shinqs/", "count": 1}, {"n": "", "name": "西武池袋本店", "lat": 35.7295, "lng": 139.7115, "city": "tokyo", "url": "/spot/seibu-ikebukuro/", "count": 1}, {"n": "", "name": "すずめや", "lat": 35.725, "lng": 139.714, "city": "tokyo", "url": "/spot/suzumeya-ikebukuro/", "count": 1}, {"n": "", "name": "大丸梅田店", "lat": 34.7018, "lng": 135.4963, "city": "osaka", "url": "/spot/daimaru-umeda/", "count": 3}, {"n": "", "name": "阪神梅田本店", "lat": 34.7003, "lng": 135.4983, "city": "osaka", "url": "/spot/hanshin-umeda/", "count": 2}, {"n": "", "name": "阪急うめだ本店", "lat": 34.7039, "lng": 135.4989, "city": "osaka", "url": "/spot/hankyu-umeda/", "count": 3}, {"n": "", "name": "粟玄", "lat": 34.6118, "lng": 135.4985, "city": "osaka", "url": "/spot/awagen-sumiyoshi/", "count": 1}, {"n": "", "name": "淀屋橋ステーションワン", "lat": 34.6922, "lng": 135.5017, "city": "osaka", "url": "/spot/yodoyabashi-station-one/", "count": 1}, {"n": "", "name": "りくろーおじさんの店 なんば本店", "lat": 34.6684, "lng": 135.5013, "city": "osaka", "url": "/spot/rikuro-namba/", "count": 2}, {"n": "", "name": "青木松風庵 なんば店", "lat": 34.665, "lng": 135.5008, "city": "osaka", "url": "/spot/aoki-shofuan-namba/", "count": 1}, {"n": "", "name": "総本家 釣鐘屋本舗", "lat": 34.6533, "lng": 135.506, "city": "osaka", "url": "/spot/tsuriganeya-shinsekai/", "count": 1}, {"n": "", "name": "あべのハルカス近鉄本店", "lat": 34.646, "lng": 135.5135, "city": "osaka", "url": "/spot/abeno-kintetsu/", "count": 2}, {"n": "", "name": "新大阪駅", "lat": 34.7334, "lng": 135.5001, "city": "osaka", "url": "/spot/shin-osaka-station/", "count": 4}]}</script></section>
+<section class="section"><h2>用途から探す</h2><div class="chips"><a class="chip-link" href="/scene/office/">職場に配る<span>10</span></a><a class="chip-link" href="/scene/business/">取引先・目上の人へ<span>11</span></a><a class="chip-link" href="/scene/before-train/">新幹線・飛行機の前に<span>21</span></a><a class="chip-link" href="/scene/long-keep/">日持ちが長い<span>16</span></a><a class="chip-link" href="/scene/petit/">1,000円以下<span>22</span></a><a class="chip-link" href="/scene/eat-today/">できたて・その日に食べる<span>10</span></a></div></section>
 <section class="section"><div class="cities"><a class="city-card c-tokyo" href="/tokyo/"><h2>東京23区の限定みやげ</h2><span class="count">16か所 ・ 28品</span><span>東京駅の改札内「グランスタ東京」と羽田空港は、駅・空港限定品が集まる場所です。新宿・渋谷・池袋のデパ地下には店舗限定のお菓子があり、浅草・上野・人形町・銀座には、その店でしか買えない老舗の和菓子があります。</span></a><a class="city-card c-osaka" href="/osaka/"><h2>大阪の限定みやげ</h2><span class="count">10か所 ・ 20品</span><span>梅田と天王寺の百貨店（阪急・阪神・大丸・あべのハルカス近鉄）は新しい限定スイーツ、なんば・新世界・住吉は老舗の名物、新大阪駅は帰り際にまとめて買える場所です。</span></a></div></section>
+<section class="section"><h2>駅・空港・街から探す</h2><div class="hub-group c-tokyo"><h3>東京23区</h3><div class="chips"><a class="chip-link" href="/station/tokyo-station/">東京駅<span>10</span></a><a class="chip-link" href="/station/haneda/">羽田空港<span>2</span></a><a class="chip-link" href="/station/ginza/">銀座<span>3</span></a><a class="chip-link" href="/station/asakusa/">浅草<span>4</span></a><a class="chip-link" href="/station/ueno/">上野・御徒町<span>1</span></a><a class="chip-link" href="/station/ningyocho/">人形町<span>1</span></a><a class="chip-link" href="/station/shinjuku/">新宿<span>1</span></a><a class="chip-link" href="/station/shibuya/">渋谷駅<span>4</span></a><a class="chip-link" href="/station/ikebukuro/">池袋<span>2</span></a></div></div><div class="hub-group c-osaka"><h3>大阪</h3><div class="chips"><a class="chip-link" href="/station/umeda/">大阪駅・梅田<span>8</span></a><a class="chip-link" href="/station/shin-osaka/">新大阪駅<span>4</span></a><a class="chip-link" href="/station/namba/">なんば<span>3</span></a><a class="chip-link" href="/station/tennoji/">天王寺<span>2</span></a><a class="chip-link" href="/station/shinsekai/">新世界<span>1</span></a><a class="chip-link" href="/station/yodoyabashi/">淀屋橋<span>1</span></a><a class="chip-link" href="/station/sumiyoshi/">住吉<span>1</span></a></div></div></section>
 <section class="section" id="near">
   <h2>近くのお店を探す</h2>
   <div class="near-box">
@@ -74,6 +79,7 @@
   <div class="formbox"><p>ここに載っていない限定みやげや、販売終了・価格の変更を知っていたら教えてください。確認してから掲載します。</p><a class="btn" href="https://forms.gle/PL3VDwr96cPR2YneA" target="_blank" rel="noopener">情報を送る ↗</a></div>
   <p>価格・販売状況は各ページの「最終確認日」時点の情報です。限定品は販売終了や価格改定が多いので、出かける前に各店の公式情報を確認してください。</p>
   <nav aria-label="フッター">
+    <a href="/#finder">条件で探す</a>
     <a href="/about/">このサイトについて</a>
     <a href="/privacy/">プライバシーポリシー</a>
   </nav>
