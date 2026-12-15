@@ -1,0 +1,1771 @@
+{
+ "cities": [
+  {
+   "id": "tokyo",
+   "name": "東京23区",
+   "short": "東京",
+   "center": [
+    35.695,
+    139.755
+   ],
+   "zoom": 13,
+   "intro": "東京駅の改札内「グランスタ東京」と羽田空港は、駅・空港限定品が集まる場所です。新宿・渋谷・池袋のデパ地下には店舗限定のお菓子があり、浅草・上野・人形町・銀座には、その店でしか買えない老舗の和菓子があります。"
+  },
+  {
+   "id": "osaka",
+   "name": "大阪",
+   "short": "大阪",
+   "center": [
+    34.69,
+    135.5
+   ],
+   "zoom": 13,
+   "intro": "梅田と天王寺の百貨店（阪急・阪神・大丸・あべのハルカス近鉄）は新しい限定スイーツ、なんば・新世界・住吉は老舗の名物、新大阪駅は帰り際にまとめて買える場所です。"
+  }
+ ],
+ "spots": [
+  {
+   "id": "gransta-tokyo",
+   "city": "tokyo",
+   "name": "グランスタ東京",
+   "sub": "JR東京駅 改札内",
+   "area": "千代田区丸の内1-9-1",
+   "lat": 35.6812,
+   "lng": 139.7671,
+   "q": "グランスタ東京",
+   "note": "改札内の商業施設です。入場券か乗車券が必要です。銀の鈴エリア・吹き抜けエリア・中央通路エリアに分かれています。",
+   "hub": "tokyo-station",
+   "access": "JR東京駅の改札内（入場券か乗車券が必要）",
+   "hours": {
+    "text": "施設の営業時間に準じます",
+    "closed": [],
+    "holiday_closed": false
+   }
+  },
+  {
+   "id": "asakusa-kameju",
+   "city": "tokyo",
+   "name": "浅草雷門 亀十",
+   "sub": "浅草",
+   "area": "台東区雷門2-18-11",
+   "lat": 35.7107,
+   "lng": 139.7967,
+   "q": "浅草雷門 亀十",
+   "note": "休日は長い行列になります。営業時間・定休日は来店前に確認してください。",
+   "hub": "asakusa",
+   "access": "",
+   "hours": {
+    "text": "営業時間・定休日は来店前に確認してください",
+    "closed": [],
+    "holiday_closed": false
+   }
+  },
+  {
+   "id": "funawa-honten",
+   "city": "tokyo",
+   "name": "舟和 本店",
+   "sub": "浅草",
+   "area": "台東区浅草",
+   "lat": 35.7116,
+   "lng": 139.7952,
+   "q": "舟和 本店 浅草",
+   "note": "本店の2・3階は喫茶室です。仲見世通りや雷門通りにも店舗があります。",
+   "hub": "asakusa",
+   "access": "",
+   "hours": {
+    "text": "営業時間・定休日は来店前に確認してください",
+    "closed": [],
+    "holiday_closed": false
+   }
+  },
+  {
+   "id": "shigemori-eishindo",
+   "city": "tokyo",
+   "name": "重盛永信堂",
+   "sub": "人形町",
+   "area": "中央区日本橋人形町2-1-1",
+   "lat": 35.6862,
+   "lng": 139.7826,
+   "q": "重盛永信堂 人形町",
+   "note": "地下鉄人形町駅からすぐ。",
+   "hub": "ningyocho",
+   "access": "地下鉄人形町駅からすぐ",
+   "hours": {
+    "text": "営業時間・定休日は来店前に確認してください",
+    "closed": [],
+    "holiday_closed": false
+   }
+  },
+  {
+   "id": "chibaya-asakusa",
+   "city": "tokyo",
+   "name": "千葉屋",
+   "sub": "浅草",
+   "area": "台東区浅草3-9-10",
+   "lat": 35.7193,
+   "lng": 139.7961,
+   "q": "千葉屋 大学芋 浅草",
+   "note": "浅草寺の北、言問通り沿いの小さな店です。火曜定休。人気の品は午後に売り切れることがあります。",
+   "hub": "asakusa",
+   "access": "",
+   "hours": {
+    "text": "営業時間は来店前に確認",
+    "closed": [
+     2
+    ],
+    "holiday_closed": false
+   }
+  },
+  {
+   "id": "matsuya-ginza",
+   "city": "tokyo",
+   "name": "松屋銀座",
+   "sub": "銀座",
+   "area": "中央区銀座3-6-1",
+   "lat": 35.672,
+   "lng": 139.7672,
+   "q": "松屋銀座 ミルフィユ メゾン フランセ",
+   "note": "地下鉄銀座駅に直結しています。食品売り場は地下1階です。",
+   "hub": "ginza",
+   "access": "地下鉄銀座駅に直結",
+   "hours": {
+    "text": "施設の営業時間に準じます",
+    "closed": [],
+    "holiday_closed": false
+   }
+  },
+  {
+   "id": "ginza-tachibana",
+   "city": "tokyo",
+   "name": "銀座たちばな",
+   "sub": "銀座",
+   "area": "中央区銀座8-7-19 江安ビル1階",
+   "lat": 35.6686,
+   "lng": 139.7604,
+   "q": "銀座たちばな かりんとう",
+   "note": "営業は平日11:00〜16:30、土曜11:00〜15:00で、日曜・祝日は休みです。閉店が早いので午前中〜昼すぎに行くのがおすすめです。",
+   "hub": "ginza",
+   "access": "",
+   "hours": {
+    "text": "平日 11:00〜16:30／土曜 11:00〜15:00",
+    "closed": [
+     0
+    ],
+    "holiday_closed": true
+   }
+  },
+  {
+   "id": "ginza-kuya",
+   "city": "tokyo",
+   "name": "空也",
+   "sub": "銀座",
+   "area": "中央区銀座6-7-19",
+   "lat": 35.6704,
+   "lng": 139.7621,
+   "q": "空也 銀座 もなか",
+   "note": "予約しておくのが確実です（電話か店頭。ウェブ予約はできません）。営業は平日10:00〜17:00、土曜10:00〜16:00で、日曜・祝日は休みです。",
+   "hub": "ginza",
+   "access": "",
+   "hours": {
+    "text": "平日 10:00〜17:00／土曜 10:00〜16:00",
+    "closed": [
+     0
+    ],
+    "holiday_closed": true
+   }
+  },
+  {
+   "id": "ueno-usagiya",
+   "city": "tokyo",
+   "name": "うさぎや",
+   "sub": "上野",
+   "area": "台東区上野1-10-10",
+   "lat": 35.7083,
+   "lng": 139.7728,
+   "q": "うさぎや 上野 どらやき",
+   "note": "JR御徒町駅・地下鉄上野広小路駅の近くです。水曜定休。日本橋と阿佐ヶ谷にも「うさぎや」がありますが、それぞれ別に営業している店です。",
+   "hub": "ueno",
+   "access": "JR御徒町駅・地下鉄上野広小路駅の近く",
+   "hours": {
+    "text": "9:00〜18:00",
+    "closed": [
+     3
+    ],
+    "holiday_closed": false
+   }
+  },
+  {
+   "id": "haneda-airport",
+   "city": "tokyo",
+   "name": "羽田空港",
+   "sub": "国内線 第1・第2ターミナル",
+   "area": "大田区羽田空港",
+   "lat": 35.5494,
+   "lng": 139.7798,
+   "q": "羽田空港 第1ターミナル",
+   "note": "第1ターミナル（JALなど）と第2ターミナル（ANAなど）で売り場が違います。保安検査場の外の売り場なら、飛行機に乗らなくても買えます。",
+   "hub": "haneda",
+   "access": "保安検査場の外の売り場は誰でも利用できる",
+   "hours": {
+    "text": "施設の営業時間に準じます",
+    "closed": [],
+    "holiday_closed": false
+   }
+  },
+  {
+   "id": "isetan-shinjuku",
+   "city": "tokyo",
+   "name": "伊勢丹新宿店",
+   "sub": "新宿",
+   "area": "新宿区新宿3-14-1",
+   "lat": 35.6917,
+   "lng": 139.7045,
+   "q": "伊勢丹新宿店",
+   "note": "地下鉄新宿三丁目駅に直結。お菓子の売り場は地下1階です。",
+   "hub": "shinjuku",
+   "access": "地下鉄新宿三丁目駅に直結",
+   "hours": {
+    "text": "施設の営業時間に準じます",
+    "closed": [],
+    "holiday_closed": false
+   }
+  },
+  {
+   "id": "tokyu-foodshow-shibuya",
+   "city": "tokyo",
+   "name": "渋谷 東急フードショー",
+   "sub": "渋谷",
+   "area": "渋谷区道玄坂1-12-1 渋谷マークシティ1階",
+   "lat": 35.6585,
+   "lng": 139.6995,
+   "q": "渋谷 東急フードショー",
+   "note": "渋谷駅に直結しています。",
+   "hub": "shibuya",
+   "access": "渋谷駅に直結",
+   "hours": {
+    "text": "施設の営業時間に準じます",
+    "closed": [],
+    "holiday_closed": false
+   }
+  },
+  {
+   "id": "tokyu-foodshow-edge",
+   "city": "tokyo",
+   "name": "東急フードショーエッジ",
+   "sub": "渋谷",
+   "area": "渋谷区渋谷2-24-12 渋谷スクランブルスクエア1階",
+   "lat": 35.6584,
+   "lng": 139.7022,
+   "q": "東急フードショーエッジ",
+   "note": "渋谷スクランブルスクエアの1階、渋谷駅に直結しています。",
+   "hub": "shibuya",
+   "access": "渋谷駅に直結",
+   "hours": {
+    "text": "施設の営業時間に準じます",
+    "closed": [],
+    "holiday_closed": false
+   }
+  },
+  {
+   "id": "shibuya-hikarie-shinqs",
+   "city": "tokyo",
+   "name": "渋谷ヒカリエ ShinQs",
+   "sub": "渋谷",
+   "area": "渋谷区渋谷2-21-1 渋谷ヒカリエ",
+   "lat": 35.659,
+   "lng": 139.7036,
+   "q": "渋谷ヒカリエ ShinQs 東横のれん街",
+   "note": "地下2階が「東横のれん街」です。",
+   "hub": "shibuya",
+   "access": "渋谷駅に直結",
+   "hours": {
+    "text": "施設の営業時間に準じます",
+    "closed": [],
+    "holiday_closed": false
+   }
+  },
+  {
+   "id": "seibu-ikebukuro",
+   "city": "tokyo",
+   "name": "西武池袋本店",
+   "sub": "池袋",
+   "area": "豊島区南池袋1-28-1",
+   "lat": 35.7295,
+   "lng": 139.7115,
+   "q": "西武池袋本店",
+   "note": "池袋駅に直結しています。",
+   "hub": "ikebukuro",
+   "access": "池袋駅に直結",
+   "hours": {
+    "text": "施設の営業時間に準じます",
+    "closed": [],
+    "holiday_closed": false
+   }
+  },
+  {
+   "id": "suzumeya-ikebukuro",
+   "city": "tokyo",
+   "name": "すずめや",
+   "sub": "池袋",
+   "area": "豊島区南池袋2-18-5",
+   "lat": 35.725,
+   "lng": 139.714,
+   "q": "すずめや 池袋 どらやき",
+   "note": "池袋駅東口から歩いて10分ほどの和菓子店。人気なので、売り切れる前の早めの時間がおすすめです。",
+   "hub": "ikebukuro",
+   "access": "池袋駅東口から徒歩10分ほど",
+   "hours": {
+    "text": "営業時間・定休日は来店前に確認してください",
+    "closed": [],
+    "holiday_closed": false
+   }
+  },
+  {
+   "id": "daimaru-umeda",
+   "city": "osaka",
+   "name": "大丸梅田店",
+   "sub": "梅田",
+   "area": "北区梅田3-1-1",
+   "lat": 34.7018,
+   "lng": 135.4963,
+   "q": "大丸梅田店",
+   "note": "JR大阪駅に直結しています。",
+   "hub": "umeda",
+   "access": "JR大阪駅に直結",
+   "hours": {
+    "text": "施設の営業時間に準じます",
+    "closed": [],
+    "holiday_closed": false
+   }
+  },
+  {
+   "id": "hanshin-umeda",
+   "city": "osaka",
+   "name": "阪神梅田本店",
+   "sub": "梅田",
+   "area": "北区梅田1-13-13",
+   "lat": 34.7003,
+   "lng": 135.4983,
+   "q": "阪神梅田本店",
+   "note": "",
+   "hub": "umeda",
+   "access": "梅田駅すぐ",
+   "hours": {
+    "text": "施設の営業時間に準じます",
+    "closed": [],
+    "holiday_closed": false
+   }
+  },
+  {
+   "id": "hankyu-umeda",
+   "city": "osaka",
+   "name": "阪急うめだ本店",
+   "sub": "梅田",
+   "area": "北区角田町8-7",
+   "lat": 34.7039,
+   "lng": 135.4989,
+   "q": "阪急うめだ本店",
+   "note": "",
+   "hub": "umeda",
+   "access": "阪急大阪梅田駅すぐ",
+   "hours": {
+    "text": "施設の営業時間に準じます",
+    "closed": [],
+    "holiday_closed": false
+   }
+  },
+  {
+   "id": "awagen-sumiyoshi",
+   "city": "osaka",
+   "name": "粟玄",
+   "sub": "住吉",
+   "area": "住吉区上住吉1-2-3",
+   "lat": 34.6118,
+   "lng": 135.4985,
+   "q": "粟玄 住吉",
+   "note": "営業は平日10:00〜17:00で、土日祝は休みです。週末の旅行では買えないので注意してください。デパートや催事では販売していません。",
+   "hub": "sumiyoshi",
+   "access": "",
+   "hours": {
+    "text": "平日 10:00〜17:00",
+    "closed": [
+     0,
+     6
+    ],
+    "holiday_closed": true
+   }
+  },
+  {
+   "id": "yodoyabashi-station-one",
+   "city": "osaka",
+   "name": "淀屋橋ステーションワン",
+   "sub": "淀屋橋",
+   "area": "中央区北浜（淀屋橋駅直結）",
+   "lat": 34.6922,
+   "lng": 135.5017,
+   "q": "淀屋橋ステーションワン 森のおはぎとキツネイロ",
+   "note": "2025年6月開業。淀屋橋駅から地下で直結しています。",
+   "hub": "yodoyabashi",
+   "access": "淀屋橋駅に直結",
+   "hours": {
+    "text": "施設の営業時間に準じます",
+    "closed": [],
+    "holiday_closed": false
+   }
+  },
+  {
+   "id": "rikuro-namba",
+   "city": "osaka",
+   "name": "りくろーおじさんの店 なんば本店",
+   "sub": "なんば",
+   "area": "中央区難波",
+   "lat": 34.6684,
+   "lng": 135.5013,
+   "q": "りくろーおじさんの店 なんば本店",
+   "note": "カフェスペース「陸カフェROOM」があり、焼きたてをその場で食べられます。",
+   "hub": "namba",
+   "access": "",
+   "hours": {
+    "text": "営業時間・定休日は来店前に確認してください",
+    "closed": [],
+    "holiday_closed": false
+   }
+  },
+  {
+   "id": "aoki-shofuan-namba",
+   "city": "osaka",
+   "name": "青木松風庵 なんば店",
+   "sub": "なんば",
+   "area": "中央区難波（なんば駅周辺）",
+   "lat": 34.665,
+   "lng": 135.5008,
+   "q": "青木松風庵 なんば店",
+   "note": "",
+   "hub": "namba",
+   "access": "",
+   "hours": {
+    "text": "営業時間・定休日は来店前に確認してください",
+    "closed": [],
+    "holiday_closed": false
+   }
+  },
+  {
+   "id": "tsuriganeya-shinsekai",
+   "city": "osaka",
+   "name": "総本家 釣鐘屋本舗",
+   "sub": "新世界",
+   "area": "浪速区恵美須東1-7-11",
+   "lat": 34.6533,
+   "lng": 135.506,
+   "q": "総本家 釣鐘屋本舗",
+   "note": "通天閣のある新世界の入り口近く、地下鉄恵美須町駅のそばにある本店です。",
+   "hub": "shinsekai",
+   "access": "地下鉄恵美須町駅のそば",
+   "hours": {
+    "text": "営業時間・定休日は来店前に確認してください",
+    "closed": [],
+    "holiday_closed": false
+   }
+  },
+  {
+   "id": "abeno-kintetsu",
+   "city": "osaka",
+   "name": "あべのハルカス近鉄本店",
+   "sub": "天王寺",
+   "area": "阿倍野区阿倍野筋1-1-43",
+   "lat": 34.646,
+   "lng": 135.5135,
+   "q": "あべのハルカス近鉄本店",
+   "note": "JR・地下鉄の天王寺駅、近鉄の大阪阿部野橋駅に直結しています。",
+   "hub": "tennoji",
+   "access": "天王寺駅・大阪阿部野橋駅に直結",
+   "hours": {
+    "text": "施設の営業時間に準じます",
+    "closed": [],
+    "holiday_closed": false
+   }
+  },
+  {
+   "id": "shin-osaka-station",
+   "city": "osaka",
+   "name": "新大阪駅",
+   "sub": "新幹線駅",
+   "area": "淀川区西中島",
+   "lat": 34.7334,
+   "lng": 135.5001,
+   "q": "新大阪駅 お土産",
+   "note": "改札内外にお土産店が多く、大阪の定番がほぼ揃います。帰り際にまとめて買うならここです。",
+   "hub": "shin-osaka",
+   "access": "改札内・改札外の両方に売り場がある",
+   "hours": {
+    "text": "施設の営業時間に準じます",
+    "closed": [],
+    "holiday_closed": false
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "audrey-tokyo-box",
+   "spot": "gransta-tokyo",
+   "name": "オードリー 東京限定BOX",
+   "shop": "AUDREY",
+   "price": "2,224円 / 12個",
+   "price_yen": 2224,
+   "keep": "製造日より90日",
+   "keep_days": 90,
+   "wrapped": null,
+   "type": "only",
+   "desc": "花束形のラングドシャ「グレイシア」のミルクとチョコが各6個。リボン付きの箱で、手土産向きです。午前中に売り切れることがあります。",
+   "where": "銀の鈴エリア",
+   "src": "funliday-tokyo",
+   "checked": "2026-10-29",
+   "formal": true
+  },
+  {
+   "id": "fairycake-lemon",
+   "spot": "gransta-tokyo",
+   "name": "ベイクドレモンケーキ",
+   "shop": "Fairycake Fair",
+   "price": "1,800円",
+   "price_yen": 1800,
+   "keep": "製造日より7日",
+   "keep_days": 7,
+   "wrapped": null,
+   "type": "only",
+   "desc": "瀬戸内レモンのコンフィと果汁を生地に練り込み、レモンアイシングで仕上げた焼き菓子です。1日20点限定。",
+   "where": "銀の鈴エリア",
+   "src": "funliday-tokyo",
+   "checked": "2026-10-29",
+   "formal": false
+  },
+  {
+   "id": "ukai-fours-secs",
+   "spot": "gransta-tokyo",
+   "name": "フールセック・アソルティ缶 東京駅限定",
+   "shop": "アトリエうかい",
+   "price": "1,600円",
+   "price_yen": 1600,
+   "keep": "製造日より30日",
+   "keep_days": 30,
+   "wrapped": true,
+   "type": "only",
+   "desc": "8種類の焼き菓子を個包装で詰めた、グランスタ東京限定デザインの缶です。",
+   "where": "銀の鈴エリア",
+   "src": "funliday-tokyo",
+   "checked": "2026-10-29",
+   "formal": true
+  },
+  {
+   "id": "suica-penguin-cookie",
+   "spot": "gransta-tokyo",
+   "name": "東京Suicaのペンギン クリームサンドクッキー",
+   "shop": "DOLCE FELICE",
+   "price": "972円 / 10枚",
+   "price_yen": 972,
+   "keep": "製造日より約180日",
+   "keep_days": 180,
+   "wrapped": true,
+   "type": "only",
+   "desc": "開くと東京駅丸の内駅舎の絵が現れる、飛び出す絵本のような箱。バニラとチョコの2種で、個包装なので職場に配りやすいです。",
+   "where": "銀の鈴エリア",
+   "src": "funliday-tokyo",
+   "checked": "2026-10-29",
+   "formal": false
+  },
+  {
+   "id": "laduree-suica-macaron",
+   "spot": "gransta-tokyo",
+   "name": "Suicaのペンギン マカロン 8個入",
+   "shop": "ラデュレ",
+   "price": "4,914円 / 8個",
+   "price_yen": 4914,
+   "keep": "冷蔵4日",
+   "keep_days": 4,
+   "wrapped": false,
+   "type": "only",
+   "desc": "Suicaのペンギンが描かれたピンクの箱入りマカロン。JREモールで事前予約もできます。",
+   "where": "吹き抜けエリア",
+   "src": "funliday-tokyo",
+   "checked": "2026-10-29",
+   "formal": false
+  },
+  {
+   "id": "marcolini-galette",
+   "spot": "gransta-tokyo",
+   "name": "ガレット ショコラ エピス",
+   "shop": "ピエール マルコリーニ",
+   "price": "3,996円 / 8枚",
+   "price_yen": 3996,
+   "keep": "製造日より45日",
+   "keep_days": 45,
+   "wrapped": null,
+   "type": "only",
+   "desc": "チョコレートを練り込んだ生地に、はちみつとスパイスを合わせたガレット。甘さ控えめで、ワインにも合います。",
+   "where": "銀の鈴エリア",
+   "src": "funliday-tokyo",
+   "checked": "2026-10-29",
+   "formal": true
+  },
+  {
+   "id": "kissakoi-brulee-tart",
+   "spot": "gransta-tokyo",
+   "name": "クレームブリュレタルト",
+   "shop": "喫茶店に恋して。",
+   "price": "950円 / 4個",
+   "price_yen": 950,
+   "keep": "販売日含め20日以上",
+   "keep_days": 20,
+   "wrapped": null,
+   "type": "only",
+   "desc": "表面をバーナーでキャラメリゼしたタルト。文庫本を模したパッケージです。",
+   "where": "銀の鈴エリア",
+   "src": "funliday-tokyo",
+   "checked": "2026-10-29",
+   "formal": false
+  },
+  {
+   "id": "maple-mania-can",
+   "spot": "gransta-tokyo",
+   "name": "メープルクッキー詰合せ缶",
+   "shop": "ザ・メープルマニア",
+   "price": "2,500円 / 14枚",
+   "price_yen": 2500,
+   "keep": "製造日より300日",
+   "keep_days": 300,
+   "wrapped": null,
+   "type": "only",
+   "desc": "2026年1月に中身が新しくなった、金色の缶のクッキー詰め合わせ。定番のメープルバタークッキーと、グランスタ限定のメープルチーズクッキーが入っています。",
+   "where": "改札内1階",
+   "src": "gransta-ranking-2026,tetsudo-gransta-2026",
+   "checked": "2026-12-13",
+   "formal": false
+  },
+  {
+   "id": "kanra-ekisha-monaka",
+   "spot": "gransta-tokyo",
+   "name": "東京駅丸の内駅舎 手付最中",
+   "shop": "銀座甘楽",
+   "price": "1,651円 / 6個",
+   "price_yen": 1651,
+   "keep": "販売日より30日以上",
+   "keep_days": 30,
+   "wrapped": true,
+   "type": "only",
+   "desc": "赤レンガ駅舎の形の最中。皮とあんが別包装で、食べる直前に挟むので皮がパリッとしています。",
+   "where": "銀の鈴エリア",
+   "src": "funliday-tokyo",
+   "checked": "2026-10-29",
+   "formal": true
+  },
+  {
+   "id": "funabashiya-torori",
+   "spot": "gransta-tokyo",
+   "name": "生くず餅 とろり",
+   "shop": "船橋屋こよみ",
+   "price": "630円",
+   "price_yen": 630,
+   "keep": "製造日より1日",
+   "keep_days": 1,
+   "wrapped": false,
+   "type": "only",
+   "desc": "とろりと溶けるような生食感のくず餅。黒蜜ときな粉付き。その日のうちに食べる自分用・近場向けです。",
+   "where": "銀の鈴エリア",
+   "src": "funliday-tokyo",
+   "checked": "2026-10-29",
+   "formal": false
+  },
+  {
+   "id": "cocoris-galette-gianduja",
+   "spot": "gransta-tokyo",
+   "name": "ガレット ジャンドゥーヤ",
+   "shop": "COCORIS",
+   "price": "1,500円 / 10個",
+   "price_yen": 1500,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": null,
+   "type": "only",
+   "formal": false,
+   "desc": "サクサクのガレットに、ヘーゼルナッツとカカオのジャンドゥーヤペーストを閉じ込めたお菓子。2026年に出た東京駅限定スイーツの売上1位です（2026年10月集計）。",
+   "where": "改札内1階",
+   "src": "tetsudo-gransta-2026",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "jagabolda-ryugu-nori",
+   "spot": "gransta-tokyo",
+   "name": "じゃがボルダチップス 龍宮のり味",
+   "shop": "じゃがボルダ（Calbee＋×東京ばな奈）",
+   "price": "1,150円 / 4袋",
+   "price_yen": 1150,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": true,
+   "type": "only",
+   "formal": false,
+   "desc": "東京駅限定の厚切りポテトチップス。和食店「広尾小野木」が監修した、あおさとすじ青のりの磯の香りの味です。甘いものが苦手な人へのお土産に。",
+   "where": "改札内1階",
+   "src": "gransta-ranking-2026,tetsudo-gransta-2026",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "ivorish-financier",
+   "spot": "gransta-tokyo",
+   "name": "フィナンシェ 5個入",
+   "shop": "Ivorish MAISON",
+   "price": "1,296円 / 5個",
+   "price_yen": 1296,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": null,
+   "type": "only",
+   "formal": false,
+   "desc": "フレンチトースト専門店「アイボリッシュ」の味をフィナンシェにした、グランスタ限定の焼き菓子。グラスフェッドバターで焼いています。2026年9月開店。",
+   "where": "改札内地下1階",
+   "src": "yahoo-gransta-2026,tetsudo-gransta-2026",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "gummitzel-can-tokyo",
+   "spot": "gransta-tokyo",
+   "name": "グミッツェル缶 6個セット TOKYO",
+   "shop": "ヒトツブカンロ",
+   "price": "1,600円 / 1缶（6個）",
+   "price_yen": 1600,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": true,
+   "type": "only",
+   "formal": false,
+   "desc": "行列ができることで知られる、外はパリッと中はもちっとしたグミ「グミッツェル」の東京駅限定缶。",
+   "where": "改札内地下1階",
+   "src": "yahoo-gransta-2026,tetsudo-gransta-2026",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "maison-cacao-cookie",
+   "spot": "gransta-tokyo",
+   "name": "生チョコクッキー グランスタ限定パッケージ",
+   "shop": "MAISON CACAO",
+   "price": "3,024円 / 12袋（3種×4袋）",
+   "price_yen": 3024,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": true,
+   "type": "only",
+   "formal": true,
+   "desc": "生チョコレートで知られるMAISON CACAOのクッキーを、グランスタ限定の箱に詰めたもの。3種類の味が4袋ずつ入っています。",
+   "where": "改札内1階",
+   "src": "gransta-ranking-2026,tetsudo-gransta-2026",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "kameju-dorayaki",
+   "spot": "asakusa-kameju",
+   "name": "どら焼（黒あん・白あん）",
+   "shop": "浅草雷門 亀十",
+   "price": "1個 約360〜430円",
+   "price_yen": 360,
+   "keep": "数日（店頭で確認）",
+   "keep_days": null,
+   "wrapped": true,
+   "type": "only",
+   "desc": "ホットケーキのようなふわふわの皮が特徴の、東京を代表するどら焼き。紹介記事によって価格が異なるため、店頭で確認してください。",
+   "where": "",
+   "src": "walkerplus,macaroni",
+   "checked": "2026-10-29",
+   "formal": false
+  },
+  {
+   "id": "funawa-imoyokan",
+   "spot": "funawa-honten",
+   "name": "芋ようかん",
+   "shop": "舟和",
+   "price": "",
+   "price_yen": null,
+   "keep": "短め（店頭で確認）",
+   "keep_days": null,
+   "wrapped": null,
+   "type": "meibutsu",
+   "desc": "明治35年創業の舟和の看板商品。皮をむいたさつまいもを砂糖と少量の塩で練り、着色料・保存料を使っていません。",
+   "where": "",
+   "src": "walkerplus,skyticket",
+   "checked": "2026-10-29",
+   "online": [
+    {
+     "label": "楽天市場で「舟和 芋ようかん」を探す",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/59366417.f2d78d96.59366418.c0bac502/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%2588%259F%25E5%2592%258C%2520%25E8%258A%258B%25E3%2582%2588%25E3%2581%2586%25E3%2581%258B%25E3%2582%2593%2F&m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%2588%259F%25E5%2592%258C%2520%25E8%258A%258B%25E3%2582%2588%25E3%2581%2586%25E3%2581%258B%25E3%2582%2593%2F"
+    }
+   ],
+   "formal": false
+  },
+  {
+   "id": "funawa-ankodama",
+   "spot": "funawa-honten",
+   "name": "あんこ玉",
+   "shop": "舟和",
+   "price": "",
+   "price_yen": null,
+   "keep": "短め（店頭で確認）",
+   "keep_days": null,
+   "wrapped": null,
+   "type": "meibutsu",
+   "desc": "あんこを寒天で包んだ一口菓子。小豆・白いんげん・抹茶・苺・みかん・珈琲の6種類で、詰め合わせると色がきれいです。",
+   "where": "",
+   "src": "walkerplus,skyticket",
+   "checked": "2026-10-29",
+   "online": [
+    {
+     "label": "楽天市場で「舟和 あんこ玉」を探す",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/59366417.f2d78d96.59366418.c0bac502/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%2588%259F%25E5%2592%258C%2520%25E3%2581%2582%25E3%2582%2593%25E3%2581%2593%25E7%258E%2589%2F&m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E8%2588%259F%25E5%2592%258C%2520%25E3%2581%2582%25E3%2582%2593%25E3%2581%2593%25E7%258E%2589%2F"
+    }
+   ],
+   "formal": false
+  },
+  {
+   "id": "shigemori-ningyoyaki",
+   "spot": "shigemori-eishindo",
+   "name": "人形焼",
+   "shop": "重盛永信堂",
+   "price": "1個 130円",
+   "price_yen": 130,
+   "keep": "数日（店頭で確認）",
+   "keep_days": null,
+   "wrapped": null,
+   "type": "only",
+   "desc": "大正6年から人形町で焼き続ける人形焼。鉄の型で焼く、昔ながらの甘いあんの味です。",
+   "where": "",
+   "src": "mapple",
+   "checked": "2026-10-29",
+   "formal": false
+  },
+  {
+   "id": "chibaya-daigakuimo",
+   "spot": "chibaya-asakusa",
+   "name": "大学芋",
+   "shop": "千葉屋",
+   "price": "400g 760円",
+   "price_yen": 760,
+   "keep": "当日中がおすすめ（店頭で確認）",
+   "keep_days": null,
+   "wrapped": false,
+   "type": "only",
+   "desc": "浅草で長く続く大学芋の専門店。蜜をからめた大学芋は冷めてもおいしいと評判です。量り売りで、支店や通販はありません。",
+   "where": "",
+   "src": "aumo-chibaya",
+   "checked": "2026-10-30",
+   "formal": false
+  },
+  {
+   "id": "millefeuille-specialite",
+   "spot": "matsuya-ginza",
+   "name": "ミルフィユ スペシャリテ",
+   "shop": "MILLE-FEUILLE MAISON FRANCAIS",
+   "price": "1,512円 / 4個",
+   "price_yen": 1512,
+   "keep": "製造日から30日",
+   "keep_days": 30,
+   "wrapped": null,
+   "type": "only",
+   "desc": "ミルフィユ専門店の看板商品。パイ生地でクリームをはさんだ焼き菓子です。店舗は松屋銀座の1店だけで、季節ごとに限定の味「ミルフィユ セゾン」も出ます。6個入2,484円、8個入3,024円、12個入4,536円。",
+   "where": "地下1階",
+   "src": "prtimes-millefeuille,gnavi-millefeuille,mapple-millefeuille",
+   "checked": "2026-10-30",
+   "formal": true
+  },
+  {
+   "id": "tachibana-karinto",
+   "spot": "ginza-tachibana",
+   "name": "かりんとう（さえだ・ころ）",
+   "shop": "銀座たちばな",
+   "price": "",
+   "price_yen": null,
+   "keep": "購入日から約2か月",
+   "keep_days": 60,
+   "wrapped": false,
+   "type": "only",
+   "desc": "細長い「さえだ」と、短く丸い「ころ」の2種類だけを作るかりんとうの名店。缶入りで、銀座の店舗だけで買えます。公式の通販はありません。",
+   "where": "",
+   "src": "fashionsnap-tachibana",
+   "checked": "2026-10-30",
+   "formal": true
+  },
+  {
+   "id": "kuya-monaka",
+   "spot": "ginza-kuya",
+   "name": "空也もなか",
+   "shop": "空也",
+   "price": "1,200円 / 10個（化粧箱1,300円）",
+   "price_yen": 1200,
+   "keep": "製造から約1週間",
+   "keep_days": 7,
+   "wrapped": false,
+   "type": "only",
+   "desc": "明治から続く銀座の和菓子店の、ひょうたん形の小さな最中。香ばしい皮に焦がし皮の風味のあんが詰まっています。通販・発送はなく、店頭でしか受け取れません。",
+   "where": "",
+   "src": "pricey-kuya,precious-kuya",
+   "checked": "2026-11-05",
+   "formal": true
+  },
+  {
+   "id": "usagiya-dorayaki",
+   "spot": "ueno-usagiya",
+   "name": "どらやき",
+   "shop": "うさぎや",
+   "price": "1個 270円",
+   "price_yen": 270,
+   "keep": "購入翌日まで",
+   "keep_days": 1,
+   "wrapped": true,
+   "type": "only",
+   "desc": "東京三大どら焼きのひとつに数えられる上野の老舗。ふっくらした皮に、粒の立ったあんがたっぷり入っています。日持ちが短いので、渡す日の直前に買うのがおすすめです。",
+   "where": "",
+   "src": "reerac-usagiya,mech-usagiya",
+   "checked": "2026-11-05",
+   "formal": false
+  },
+  {
+   "id": "hanegumo-cheese",
+   "spot": "haneda-airport",
+   "name": "羽雲（プレミアムチーズ）",
+   "shop": "叶 匠壽庵",
+   "price": "1,620円 / 5個（単品324円）",
+   "price_yen": 324,
+   "keep": "製造日から36日",
+   "keep_days": 36,
+   "wrapped": true,
+   "type": "only",
+   "desc": "雲のようにふわもちの生地で作る、羽田空港限定のどら焼き「羽雲」の一種。ゴーダチーズを使った味です。第1ターミナル2階の「HANEDA STAR & LUXE」、第2ターミナル2階の「金の翼」などで売っています。",
+   "where": "第1・第2ターミナル 2階",
+   "src": "atpress-hanegumo,funliday-haneda",
+   "checked": "2026-11-05",
+   "formal": false
+  },
+  {
+   "id": "butter-itoko-haneda",
+   "spot": "haneda-airport",
+   "name": "バターのいとこ 羽田空港限定 ご当地BOX",
+   "shop": "GOOD NEWS",
+   "price": "",
+   "price_yen": null,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": true,
+   "type": "only",
+   "desc": "人気のゴーフレット「バターのいとこ」の羽田限定の箱。中でもチョコキャラメル味は羽田空港でしか買えません。第2ターミナルの「GOOD NEWS TOKYO」などで扱っています。",
+   "where": "",
+   "src": "funliday-haneda",
+   "checked": "2026-11-05",
+   "formal": false
+  },
+  {
+   "id": "fika-hallongrottor",
+   "spot": "isetan-shinjuku",
+   "name": "ハッロングロットル",
+   "shop": "Fika",
+   "price": "1,188円",
+   "price_yen": 1188,
+   "keep": "45日",
+   "keep_days": 45,
+   "wrapped": null,
+   "type": "only",
+   "desc": "北欧の伝統的なジャムクッキー。Fikaは伊勢丹新宿店だけで展開する北欧菓子のブランドです。",
+   "where": "",
+   "src": "napcamp-shinjuku",
+   "checked": "2026-11-07",
+   "formal": false
+  },
+  {
+   "id": "bankaku-shibuya-box",
+   "spot": "tokyu-foodshow-shibuya",
+   "name": "ゆかり詰合せ箱（渋谷限定BOX）",
+   "shop": "坂角総本舖",
+   "price": "1,383円 / ゆかり8枚入×2袋",
+   "price_yen": 1383,
+   "keep": "常温で日持ちする",
+   "keep_days": null,
+   "wrapped": true,
+   "type": "only",
+   "desc": "名古屋の海老せんべい「ゆかり」を、渋谷限定のデザインの箱に詰めたもの。中身は定番のゆかりなので、箱で渋谷らしさを出したいときに向いています。",
+   "where": "",
+   "src": "walker-shibuya",
+   "checked": "2026-11-07",
+   "formal": false
+  },
+  {
+   "id": "wanko-canele",
+   "spot": "tokyu-foodshow-shibuya",
+   "name": "渋谷わんこカヌレ",
+   "shop": "立町カヌレ",
+   "price": "1個 360円",
+   "price_yen": 360,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": null,
+   "type": "only",
+   "desc": "広島のカヌレ専門店が作る、渋谷限定の犬の形のカヌレ。ハチ公の街らしいお土産です。",
+   "where": "",
+   "src": "walker-shibuya",
+   "checked": "2026-11-07",
+   "formal": false
+  },
+  {
+   "id": "mels-shibuya-box",
+   "spot": "tokyu-foodshow-edge",
+   "name": "メルメル 渋谷限定ボックス",
+   "shop": "Mels CARAMEL WORKS",
+   "price": "1,050円 / 4枚",
+   "price_yen": 1050,
+   "keep": "常温で日持ちする",
+   "keep_days": null,
+   "wrapped": true,
+   "type": "only",
+   "desc": "キャラメルを使った焼き菓子の、渋谷限定の箱。東急フードショーエッジでの限定販売です。",
+   "where": "",
+   "src": "walker-shibuya",
+   "checked": "2026-11-07",
+   "formal": false
+  },
+  {
+   "id": "robuchon-hikarie-petit",
+   "spot": "shibuya-hikarie-shinqs",
+   "name": "ヒカリエ プチ",
+   "shop": "ル パン ドゥ ジョエル・ロブション",
+   "price": "3,201円 / 8個",
+   "price_yen": 3201,
+   "keep": "常温で日持ちする",
+   "keep_days": null,
+   "wrapped": null,
+   "type": "only",
+   "desc": "ジョエル・ロブションのパン屋が作る、ShinQs店限定の焼き菓子の詰め合わせ。きちんとした手土産にしたいときに向いています。",
+   "where": "地下2階 東横のれん街",
+   "src": "walker-shibuya",
+   "checked": "2026-11-07",
+   "formal": true
+  },
+  {
+   "id": "bombe-echire",
+   "spot": "seibu-ikebukuro",
+   "name": "ボンブ・エシレ",
+   "shop": "エシレ・パティスリー オ ブール",
+   "price": "1個 540円",
+   "price_yen": 540,
+   "keep": "購入日含め3日",
+   "keep_days": 3,
+   "wrapped": false,
+   "type": "only",
+   "desc": "フランスの発酵バター「エシレ」の専門店が作る、西武池袋本店でしか買えない焼き菓子。1人6個までの購入制限があります。",
+   "where": "7階",
+   "src": "macaroni-ikebukuro",
+   "checked": "2026-11-07",
+   "formal": false
+  },
+  {
+   "id": "suzumeya-dorayaki",
+   "spot": "suzumeya-ikebukuro",
+   "name": "どらやき",
+   "shop": "すずめや",
+   "price": "1個 250円（6個入1,500円）",
+   "price_yen": 250,
+   "keep": "翌日まで",
+   "keep_days": 1,
+   "wrapped": null,
+   "type": "only",
+   "desc": "池袋の小さな和菓子店の、もっちりした皮のどらやき。支店はなく、この店でしか買えません。手作りの最中や季節の生菓子もあります。",
+   "where": "",
+   "src": "macaroni-ikebukuro",
+   "checked": "2026-11-07",
+   "formal": false
+  },
+  {
+   "id": "mitarashi-almond",
+   "spot": "daimaru-umeda",
+   "name": "大阪みたらしアーモンド",
+   "shop": "アーモンドマイスター",
+   "price": "400円 / 1袋",
+   "price_yen": 400,
+   "keep": "長め",
+   "keep_days": null,
+   "wrapped": false,
+   "type": "only",
+   "desc": "大阪・関西万博にあわせて生まれた、大丸梅田店限定の大阪みやげ。オーストラリア産アーモンドを甘辛いみたらし味に仕上げています。チャック付きの袋入り。",
+   "where": "",
+   "src": "funliday-osaka",
+   "checked": "2026-10-29",
+   "formal": false
+  },
+  {
+   "id": "hakko-lemon-cake",
+   "spot": "daimaru-umeda",
+   "name": "HAKKOレモンケーキ",
+   "shop": "P.P.HAKKO",
+   "price": "1,512円 / 5個（単品270円〜）",
+   "price_yen": 270,
+   "keep": "製造日より28日",
+   "keep_days": 28,
+   "wrapped": true,
+   "type": "only",
+   "desc": "発酵バターとレモンビネガーを合わせたしっとりしたレモンケーキ。いわぎレモンと百花蜜を使っています。",
+   "where": "",
+   "src": "funliday-osaka",
+   "checked": "2026-10-29",
+   "formal": false
+  },
+  {
+   "id": "kiyasu-mitarashi",
+   "spot": "daimaru-umeda",
+   "name": "みたらし団子",
+   "shop": "喜八洲総本舗",
+   "price": "1本 140円",
+   "price_yen": 140,
+   "keep": "当日中",
+   "keep_days": 0,
+   "wrapped": false,
+   "type": "meibutsu",
+   "desc": "注文後に直火で炙る俵形の団子。焦げ具合を「少なめ・普通・多め」から選べます。大丸梅田店にはイートインがあります。",
+   "where": "",
+   "src": "funliday-osaka",
+   "checked": "2026-10-29",
+   "formal": false
+  },
+  {
+   "id": "vani-sand-cookie",
+   "spot": "hanshin-umeda",
+   "name": "VANI サンドクッキー",
+   "shop": "VANI",
+   "price": "1,080円 / 9個",
+   "price_yen": 1080,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": null,
+   "type": "only",
+   "desc": "バニラを主役にしたブランドの、バニラ風味チョコをはさんだ薄焼きクッキー。阪神梅田本店限定です。",
+   "where": "",
+   "src": "funliday-osaka",
+   "checked": "2026-10-29",
+   "formal": false
+  },
+  {
+   "id": "saltra-assort",
+   "spot": "hanshin-umeda",
+   "name": "SALTRA 焼き菓子アソート",
+   "shop": "SALTRA",
+   "price": "3,240円 / 14個",
+   "price_yen": 3240,
+   "keep": "約30〜45日",
+   "keep_days": 30,
+   "wrapped": null,
+   "type": "area",
+   "desc": "淡路島の藻塩と赤穂のにがり塩を使い分けた、甘じょっぱい焼き菓子の詰め合わせ。2025年11月に阪神梅田本店1階に出店しました。",
+   "where": "1階",
+   "src": "funliday-osaka",
+   "checked": "2026-10-29",
+   "formal": true
+  },
+  {
+   "id": "drooly-assort-m",
+   "spot": "hanshin-umeda",
+   "name": "DROOLY アソートM",
+   "shop": "DROOLY",
+   "price": "3,240円",
+   "price_yen": 3240,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": null,
+   "type": "only",
+   "formal": true,
+   "desc": "チーズとはちみつを使った焼き菓子のブランド。フィナンシェ5個・クッキー6枚・パイサンド5個の詰め合わせで、阪神梅田本店でしか買えません。",
+   "where": "地下1階 食の阪神",
+   "src": "levecolle-hanshin",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "classica-butter-castella",
+   "spot": "hanshin-umeda",
+   "name": "バターカステラ",
+   "shop": "クラシカ",
+   "price": "2,214円 / 10個",
+   "price_yen": 2214,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": null,
+   "type": "only",
+   "formal": false,
+   "desc": "バターの風味が強いカステラ。阪神梅田本店限定です。",
+   "where": "地下1階 食の阪神",
+   "src": "levecolle-hanshin",
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "caramel-crown",
+   "spot": "hankyu-umeda",
+   "name": "THE バターキャラメルサンド",
+   "shop": "THE CARAMEL CROWN",
+   "price": "1,188円 / 5個",
+   "price_yen": 1188,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": null,
+   "type": "area",
+   "desc": "とろける生食感のバターキャラメルを、発酵バターのサブレではさんだお菓子。2025年4月に阪急うめだ本店で開店しました。",
+   "where": "",
+   "src": "funliday-osaka",
+   "checked": "2026-10-29",
+   "formal": false
+  },
+  {
+   "id": "butter-itoko-hiruzen",
+   "spot": "hankyu-umeda",
+   "name": "バターのいとこ ヒルゼンリッチバター ラムレーズン",
+   "shop": "GOOD NEWS",
+   "price": "1個 378円",
+   "price_yen": 378,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": true,
+   "type": "only",
+   "desc": "「バターのいとこ」の阪急うめだ本店限定の味。ラムレーズンを合わせた濃厚なバターの風味です。",
+   "where": "",
+   "src": "lmaga-hankyu",
+   "checked": "2026-11-05",
+   "formal": false
+  },
+  {
+   "id": "masahiko-ozumi-montblanc",
+   "spot": "hankyu-umeda",
+   "name": "モンブラン リュンヌ マロン",
+   "shop": "マサヒコ オズミ パリ",
+   "price": "961円",
+   "price_yen": 961,
+   "keep": "当日中（生菓子）",
+   "keep_days": 0,
+   "wrapped": false,
+   "type": "only",
+   "desc": "阪急うめだ本店限定のモンブラン。生菓子なので、自分用や近くの人への手土産向きです。",
+   "where": "",
+   "src": "lmaga-hankyu",
+   "checked": "2026-11-05",
+   "formal": false
+  },
+  {
+   "id": "awagen-wayo",
+   "spot": "awagen-sumiyoshi",
+   "name": "和洋",
+   "shop": "粟玄",
+   "price": "1,080円 / 約90g",
+   "price_yen": 1080,
+   "keep": "約2か月",
+   "keep_days": 60,
+   "wrapped": false,
+   "type": "meibutsu",
+   "desc": "ローストしたアーモンドを、コーヒーと生クリームの風味で包んだお菓子。おこしの老舗が作る、甘さ控えめの大人向けの味で、G20大阪サミットの手土産にも選ばれました。店舗は住吉の1店だけですが、公式の通販はあります。",
+   "where": "",
+   "src": "funliday-osaka,gnavi-awagen",
+   "checked": "2026-11-05",
+   "online": [
+    {
+     "label": "楽天市場で「粟玄 和洋」を探す",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/59366417.f2d78d96.59366418.c0bac502/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25B2%259F%25E7%258E%2584%2520%25E5%2592%258C%25E6%25B4%258B%2F&m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25B2%259F%25E7%258E%2584%2520%25E5%2592%258C%25E6%25B4%258B%2F"
+    }
+   ],
+   "formal": true
+  },
+  {
+   "id": "morinoohagi-kitsuneiro",
+   "spot": "yodoyabashi-station-one",
+   "name": "森のおはぎ / キツネイロのどら焼",
+   "shop": "森のおはぎとキツネイロ",
+   "price": "おはぎ1個 約200円〜",
+   "price_yen": 200,
+   "keep": "当日〜（店頭で確認）",
+   "keep_days": null,
+   "wrapped": null,
+   "type": "only",
+   "desc": "豊中のおはぎ専門店と伊丹のどら焼き専門店の和菓子を一度に買える店。駅や百貨店での取り扱いはなく、この店舗だけで買えます。",
+   "where": "",
+   "src": "funliday-osaka",
+   "checked": "2026-10-29",
+   "formal": false
+  },
+  {
+   "id": "rikuro-cheesecake",
+   "spot": "rikuro-namba",
+   "name": "焼きたてチーズケーキ",
+   "shop": "りくろーおじさんの店",
+   "price": "1,065円 / 1台",
+   "price_yen": 1065,
+   "keep": "冷蔵3日",
+   "keep_days": 3,
+   "wrapped": false,
+   "type": "area",
+   "desc": "1984年から続く、ふわふわ・しゅわしゅわの定番。底に自家製のレーズン入り。混雑時は購入制限がかかることがあります。",
+   "where": "",
+   "src": "funliday-osaka",
+   "checked": "2026-10-29",
+   "formal": false
+  },
+  {
+   "id": "rikuro-makipie",
+   "spot": "rikuro-namba",
+   "name": "薪パイ",
+   "shop": "りくろーおじさんの店",
+   "price": "980円 / 8本",
+   "price_yen": 980,
+   "keep": "製造日より15日",
+   "keep_days": 15,
+   "wrapped": true,
+   "type": "area",
+   "desc": "店の焼き菓子で人気No.1。ねじって焼いたバターたっぷりのパイです。チーズケーキより日持ちするので、遠方へのお土産に向いています。",
+   "where": "",
+   "src": "funliday-osaka",
+   "checked": "2026-10-29",
+   "formal": false
+  },
+  {
+   "id": "yakitate-tsukigesho",
+   "spot": "aoki-shofuan-namba",
+   "name": "焼きたて月化粧",
+   "shop": "青木松風庵",
+   "price": "1個 160円",
+   "price_yen": 160,
+   "keep": "製造日含め3日",
+   "keep_days": 3,
+   "wrapped": false,
+   "type": "only",
+   "desc": "店内のオーブンで焼いた出来たての月化粧。なんば店限定です。箱入りの通常版（6個990円）は駅や空港でも買えます。",
+   "where": "",
+   "src": "funliday-osaka",
+   "checked": "2026-10-29",
+   "formal": false
+  },
+  {
+   "id": "tsurigane-manju",
+   "spot": "tsuriganeya-shinsekai",
+   "name": "釣鐘まんじゅう",
+   "shop": "総本家 釣鐘屋本舗",
+   "price": "",
+   "price_yen": null,
+   "keep": "製造日より45日",
+   "keep_days": 45,
+   "wrapped": true,
+   "type": "meibutsu",
+   "desc": "四天王寺の大釣鐘にちなんで作られた、釣鐘の形のカステラまんじゅう。中はこしあんです。3個・5個・10個入りがあり、日持ちが長いので遠方へのお土産に向いています。",
+   "where": "",
+   "src": "omiya-tsurigane",
+   "checked": "2026-11-05",
+   "online": [
+    {
+     "label": "総本家 釣鐘屋本舗 楽天市場店",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/59366417.f2d78d96.59366418.c0bac502/?pc=https%3A%2F%2Fwww.rakuten.co.jp%2Ftsurigane%2F&m=https%3A%2F%2Fwww.rakuten.co.jp%2Ftsurigane%2F"
+    }
+   ],
+   "formal": false
+  },
+  {
+   "id": "harukastella",
+   "spot": "abeno-kintetsu",
+   "name": "あべのハルカステラ（6個入）",
+   "shop": "あべのハルカス近鉄本店",
+   "price": "",
+   "price_yen": null,
+   "keep": "製造日から36日",
+   "keep_days": 36,
+   "wrapped": true,
+   "type": "only",
+   "desc": "「ハルカス」と「カステラ」をかけた、あべのハルカスでしか買えないカステラ。日持ちが長いので、遠方へのお土産に向いています。",
+   "where": "タワー館 地下1階",
+   "src": "levecolle-abeno",
+   "checked": "2026-11-07",
+   "formal": false
+  },
+  {
+   "id": "master-abeno-selection",
+   "spot": "abeno-kintetsu",
+   "name": "ザ・マスター セレクション（9個入・近鉄本店限定パッケージ）",
+   "shop": "ザ・マスター",
+   "price": "",
+   "price_yen": null,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": true,
+   "type": "only",
+   "desc": "ラムレーズンバタークッキー3個、バターフィナンシェ4個、ラムレーズンバターケーキ2個の詰め合わせ。あべのハルカス近鉄本店限定のパッケージです。",
+   "where": "",
+   "src": "levecolle-abeno",
+   "checked": "2026-11-07",
+   "formal": true
+  },
+  {
+   "id": "horai-butaman",
+   "spot": "shin-osaka-station",
+   "name": "551蓬莱 豚まん",
+   "shop": "551蓬莱",
+   "price": "",
+   "price_yen": null,
+   "keep": "冷蔵で購入日含め約3日",
+   "keep_days": 3,
+   "wrapped": false,
+   "type": "area",
+   "desc": "豚肉と玉ねぎだけの具を、ほんのり甘いもっちり生地で包んだ豚まん。店舗は関西だけです。肉製品なので、海外へは多くの国で持ち込めません。",
+   "where": "",
+   "src": "funliday-osaka",
+   "checked": "2026-10-29",
+   "formal": false
+  },
+  {
+   "id": "takopatie",
+   "spot": "shin-osaka-station",
+   "name": "たこパティエ",
+   "shop": "瓢月堂",
+   "price": "778円 / 12個",
+   "price_yen": 778,
+   "keep": "製造日より60日",
+   "keep_days": 60,
+   "wrapped": true,
+   "type": "meibutsu",
+   "desc": "ソース・マヨネーズ・鰹節・青のりの風味を折りパイに閉じこめた、たこ焼き風のお菓子。新大阪駅の売店で60か月連続ランキング1位を取りました。",
+   "where": "",
+   "src": "funliday-osaka",
+   "checked": "2026-10-29",
+   "online": [
+    {
+     "label": "楽天市場で「たこパティエ」を探す",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/59366417.f2d78d96.59366418.c0bac502/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2581%259F%25E3%2581%2593%25E3%2583%2591%25E3%2583%2586%25E3%2582%25A3%25E3%2582%25A8%2F&m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2581%259F%25E3%2581%2593%25E3%2583%2591%25E3%2583%2586%25E3%2582%25A3%25E3%2582%25A8%2F"
+    }
+   ],
+   "formal": false
+  },
+  {
+   "id": "mitarashi-komochi",
+   "spot": "shin-osaka-station",
+   "name": "みたらし小餅",
+   "shop": "千鳥屋宗家",
+   "price": "710円 / 12個",
+   "price_yen": 710,
+   "keep": "2〜3日",
+   "keep_days": 2,
+   "wrapped": null,
+   "type": "meibutsu",
+   "desc": "みたらしだれを餅で包んだ一口サイズ。手を汚さずにみたらし団子の味を楽しめます。",
+   "where": "",
+   "src": "funliday-osaka",
+   "checked": "2026-10-29",
+   "online": [
+    {
+     "label": "楽天市場で「みたらし小餅」を探す",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/59366417.f2d78d96.59366418.c0bac502/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%2583%25E9%25B3%25A5%25E5%25B1%258B%25E5%25AE%2597%25E5%25AE%25B6%2520%25E3%2581%25BF%25E3%2581%259F%25E3%2582%2589%25E3%2581%2597%25E5%25B0%258F%25E9%25A4%2585%2F&m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258D%2583%25E9%25B3%25A5%25E5%25B1%258B%25E5%25AE%2597%25E5%25AE%25B6%2520%25E3%2581%25BF%25E3%2581%259F%25E3%2582%2589%25E3%2581%2597%25E5%25B0%258F%25E9%25A4%2585%2F"
+    }
+   ],
+   "formal": false
+  },
+  {
+   "id": "osaka-hanalangue",
+   "spot": "shin-osaka-station",
+   "name": "大阪花ラング",
+   "shop": "大阪花ラング",
+   "price": "972円 / 6個",
+   "price_yen": 972,
+   "keep": "製造日より45日",
+   "keep_days": 45,
+   "wrapped": true,
+   "type": "meibutsu",
+   "desc": "花の形のラングドシャに、大阪産はちみつのクリームとドライフルーツ。個包装で、職場に配るお土産に向いています。",
+   "where": "",
+   "src": "funliday-osaka",
+   "checked": "2026-10-29",
+   "online": [
+    {
+     "label": "楽天市場で「大阪花ラング」を探す",
+     "url": "https://hb.afl.rakuten.co.jp/hgc/59366417.f2d78d96.59366418.c0bac502/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A4%25A7%25E9%2598%25AA%25E8%258A%25B1%25E3%2583%25A9%25E3%2583%25B3%25E3%2582%25B0%2F&m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25A4%25A7%25E9%2598%25AA%25E8%258A%25B1%25E3%2583%25A9%25E3%2583%25B3%25E3%2582%25B0%2F"
+    }
+   ],
+   "formal": false
+  },
+  {
+   "id": "chips-tips-milk-langue",
+   "spot": "shin-osaka-station",
+   "name": "ミルクラングドシャ",
+   "shop": "Chips&tips",
+   "price": "810円 / 5個",
+   "price_yen": 810,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": true,
+   "type": "area",
+   "desc": "ホワイトチョコをミルククリームとミルククッキーではさんだ5層のラングドシャ。新大阪駅（中央改札口外のアントレマルシェ）と大丸梅田店でしか買えず、通販もありません。",
+   "where": "中央改札口外 アントレマルシェ",
+   "src": "funliday-shinosaka-2026",
+   "checked": "2026-12-13",
+   "formal": false
+  },
+  {
+   "id": "dojima-ichigo-yogurt-roll",
+   "spot": "shin-osaka-station",
+   "name": "堂島いちごヨーグルトロール",
+   "shop": "パティスリー モンシェール",
+   "price": "1,620円",
+   "price_yen": 1620,
+   "keep": "当日中",
+   "keep_days": 0,
+   "wrapped": false,
+   "type": "only",
+   "desc": "「堂島ロール」のモンシェールが新大阪駅だけで売るロールケーキ。国産いちごとヨーグルトクリームを巻いています。新幹線改札内の「Sweets PATIO」で買えます。",
+   "where": "新幹線改札内 Sweets PATIO",
+   "src": "rakuten-shinosaka,macaroni-shinosaka",
+   "checked": "2026-12-13",
+   "formal": false
+  }
+ ],
+ "sources": {
+  "funliday-tokyo": {
+   "title": "Funliday「東京駅でしか買えないお土産26選」（2026年9月）",
+   "url": "https://www.funliday.com/posts/2026-tokyo-eki-omiyage/"
+  },
+  "funliday-osaka": {
+   "title": "Funliday「大阪おすすめお土産20選」（2026年8月）",
+   "url": "https://www.funliday.com/posts/osaka-omiyage/"
+  },
+  "walkerplus": {
+   "title": "ウォーカープラス「浅草周辺のおすすめあんこ」",
+   "url": "https://www.walkerplus.com/article/193817/"
+  },
+  "macaroni": {
+   "title": "macaroni「亀十」",
+   "url": "https://macaro-ni.jp/17751?page=6"
+  },
+  "skyticket": {
+   "title": "skyticket観光ガイド「浅草のお土産」",
+   "url": "https://skyticket.jp/guide/254766/"
+  },
+  "mapple": {
+   "title": "まっぷるトラベルガイド「重盛永信堂」",
+   "url": "https://www.mapple.net/region/a0303010000_g02060500_s-situation=one/spot/"
+  },
+  "aumo-chibaya": {
+   "title": "aumo「浅草のおすすめ食べ歩き」千葉屋（2025年8月時点）",
+   "url": "https://aumo.jp/articles/46015"
+  },
+  "prtimes-millefeuille": {
+   "title": "PR TIMES「MILLE-FEUILLE MAISON FRANCAIS ミルフィユ セゾン発売」（2026年5月）",
+   "url": "https://prtimes.jp/main/html/rd/p/000001586.000016051.html"
+  },
+  "gnavi-millefeuille": {
+   "title": "ぐるなび 接待の手土産「ミルフィユ スペシャリテ」",
+   "url": "https://temiyage.gnavi.co.jp/item/00000873/"
+  },
+  "mapple-millefeuille": {
+   "title": "まっぷる「ミルフィユ メゾン フランセ」",
+   "url": "https://www.mapple.net/spot/13026951/"
+  },
+  "fashionsnap-tachibana": {
+   "title": "FASHIONSNAP「銀座たちばなのかりんとう」（2023年9月）",
+   "url": "https://www.fashionsnap.com/article/ginza-tachibana/"
+  },
+  "pricey-kuya": {
+   "title": "pricey「空也もなか10個の値段は？」（2026年4月更新）",
+   "url": "https://www.pricey.jp/web/articles/2973"
+  },
+  "precious-kuya": {
+   "title": "Precious.jp「空也もなか」",
+   "url": "https://precious.jp/articles/-/9291"
+  },
+  "reerac-usagiya": {
+   "title": "「上野うさぎや どら焼きレビュー」（2026年10月）",
+   "url": "https://reerac.net/blog/2026/10/18/usagiya-dorayaki-ueno/"
+  },
+  "mech-usagiya": {
+   "title": "三菱地所の住まいリレー「うさぎや」",
+   "url": "https://www.mec-h.com/town/mh-ueno/53"
+  },
+  "atpress-hanegumo": {
+   "title": "@Press「羽雲（プレミアムチーズ）新発売」（2025年2月）",
+   "url": "https://www.atpress.ne.jp/news/425368"
+  },
+  "funliday-haneda": {
+   "title": "Funliday「羽田空港のお土産」（2026年10月）",
+   "url": "https://www.funliday.com/posts/haneda-domestic-omiyage/"
+  },
+  "gnavi-awagen": {
+   "title": "ぐるなび 接待の手土産「和洋」",
+   "url": "https://temiyage.gnavi.co.jp/item/00000009/"
+  },
+  "omiya-tsurigane": {
+   "title": "おみや「総本家釣鐘屋本舗 釣鐘まんじゅう」",
+   "url": "https://omiyadata.jp/souvenir/tsuriganeyahonpo-tsuriganemanju/"
+  },
+  "lmaga-hankyu": {
+   "title": "Lmaga.jp「買えるのは阪急うめだだけ…大阪土産のスイーツ5選」（2026年4月）",
+   "url": "https://www.lmaga.jp/news/2026/04/1044185/"
+  },
+  "napcamp-shinjuku": {
+   "title": "なっぷマガジン「新宿のお土産12選」（2026年10月更新）",
+   "url": "https://www.nap-camp.com/mag/5647"
+  },
+  "walker-shibuya": {
+   "title": "ウォーカープラス「渋谷駅周辺で買える夏の手土産＆グルメ」（2026年8月）",
+   "url": "https://www.walkerplus.com/article/1428800/"
+  },
+  "macaroni-ikebukuro": {
+   "title": "macaroni「池袋のお土産」（2025年5月更新）",
+   "url": "https://macaro-ni.jp/144624"
+  },
+  "levecolle-abeno": {
+   "title": "「あべのハルカス近鉄百貨店の限定お土産」（2026年8月更新）",
+   "url": "https://store.levecolle.co.jp/blogs/review/abenoharukas-tennouji"
+  },
+  "gransta-ranking-2026": {
+   "title": "グランスタ「2026年新作 東京駅限定手土産ランキング」（2026年11月）",
+   "url": "https://www.gransta.jp/news/info/2026newomiyage_ranking/"
+  },
+  "tetsudo-gransta-2026": {
+   "title": "鉄道チャンネル「グランスタ東京 2026年新商品・東京駅限定スイーツ売上TOP10」（2026年12月）",
+   "url": "https://tetsudo-ch.com/13046240.html"
+  },
+  "yahoo-gransta-2026": {
+   "title": "オリコン「グランスタ東京 限定手土産スイーツ売上TOP10」（2026年11月）",
+   "url": "https://news.yahoo.co.jp/articles/7d664f0fb9fc314e304e01546f90a94c5493bead"
+  },
+  "funliday-shinosaka-2026": {
+   "title": "Funliday「新大阪駅のお土産10選」（2026年10月）",
+   "url": "https://www.funliday.com/posts/shinosaka-eki-omiyage/"
+  },
+  "rakuten-shinosaka": {
+   "title": "楽天トラベル「新大阪駅のおすすめ土産」",
+   "url": "https://travel.rakuten.co.jp/mytrip/howto/shinosaka-station-souvenir"
+  },
+  "macaroni-shinosaka": {
+   "title": "macaroni「新大阪でしか買えないお土産15選」（2026年）",
+   "url": "https://macaro-ni.jp/149051"
+  },
+  "levecolle-hanshin": {
+   "title": "「阪神梅田本店でしか買えない限定お土産」（2026年8月更新）",
+   "url": "https://store.levecolle.co.jp/blogs/review/hanshin-umeda-sweets"
+  }
+ },
+ "hubs": [
+  {
+   "id": "tokyo-station",
+   "city": "tokyo",
+   "name": "東京駅",
+   "kind": "駅",
+   "intro": "東京駅の改札内「グランスタ東京」には、東京駅でしか買えないお菓子が集まっています。改札内なので、新幹線に乗る前に買うのにも便利です。"
+  },
+  {
+   "id": "haneda",
+   "city": "tokyo",
+   "name": "羽田空港",
+   "kind": "空港",
+   "intro": "国内線の第1・第2ターミナルで買える、羽田空港限定のお土産です。ターミナルによって売り場が違うので、乗る航空会社のターミナルを確かめておきましょう。"
+  },
+  {
+   "id": "ginza",
+   "city": "tokyo",
+   "name": "銀座",
+   "kind": "街",
+   "intro": "支店を持たない老舗の和菓子店と、1店舗だけの専門店がある街。閉店が早く、日曜・祝日が休みの店が多いので、平日の昼までに行くのが確実です。"
+  },
+  {
+   "id": "asakusa",
+   "city": "tokyo",
+   "name": "浅草",
+   "kind": "街",
+   "intro": "雷門の周りに、その店でしか買えない名物が集まる街。行列店が多いので、早い時間がおすすめです。"
+  },
+  {
+   "id": "ueno",
+   "city": "tokyo",
+   "name": "上野・御徒町",
+   "kind": "街",
+   "intro": "東京三大どら焼きの一つに数えられる「うさぎや」がある街です。"
+  },
+  {
+   "id": "ningyocho",
+   "city": "tokyo",
+   "name": "人形町",
+   "kind": "街",
+   "intro": "昔ながらの人形焼の店が残る下町です。"
+  },
+  {
+   "id": "shinjuku",
+   "city": "tokyo",
+   "name": "新宿",
+   "kind": "駅",
+   "intro": "伊勢丹新宿店には、ここにしか店がないブランドがあります。"
+  },
+  {
+   "id": "shibuya",
+   "city": "tokyo",
+   "name": "渋谷駅",
+   "kind": "駅",
+   "intro": "渋谷駅直結の3つの食品売り場で、渋谷限定の箱や形のお菓子が買えます。駅から出ずに回れます。"
+  },
+  {
+   "id": "ikebukuro",
+   "city": "tokyo",
+   "name": "池袋",
+   "kind": "駅",
+   "intro": "駅直結の西武池袋本店と、歩いて行ける和菓子の名店があります。"
+  },
+  {
+   "id": "umeda",
+   "city": "osaka",
+   "name": "大阪駅・梅田",
+   "kind": "駅",
+   "intro": "大丸・阪神・阪急の3つの百貨店に、その店だけの限定スイーツがあります。どれも駅のすぐそばなので、まとめて回れます。"
+  },
+  {
+   "id": "shin-osaka",
+   "city": "osaka",
+   "name": "新大阪駅",
+   "kind": "駅",
+   "intro": "新幹線の駅の改札内外に、大阪の定番みやげがほぼ揃っています。帰り際にまとめて買うならここです。"
+  },
+  {
+   "id": "namba",
+   "city": "osaka",
+   "name": "なんば",
+   "kind": "街",
+   "intro": "焼きたてのチーズケーキや月化粧など、できたてを買える店がある街です。"
+  },
+  {
+   "id": "tennoji",
+   "city": "osaka",
+   "name": "天王寺",
+   "kind": "駅",
+   "intro": "あべのハルカス近鉄本店には、ハルカスでしか買えないお菓子があります。"
+  },
+  {
+   "id": "shinsekai",
+   "city": "osaka",
+   "name": "新世界",
+   "kind": "街",
+   "intro": "通天閣のある新世界の入り口に、釣鐘まんじゅうの本店があります。"
+  },
+  {
+   "id": "yodoyabashi",
+   "city": "osaka",
+   "name": "淀屋橋",
+   "kind": "駅",
+   "intro": "淀屋橋駅直結の商業施設に、ほかでは買えない和菓子の店があります。"
+  },
+  {
+   "id": "sumiyoshi",
+   "city": "osaka",
+   "name": "住吉",
+   "kind": "街",
+   "intro": "住吉大社の近くに、1店舗だけのお菓子の老舗があります。平日しか開いていないので注意してください。"
+  }
+ ],
+ "featured": [
+  "cocoris-galette-gianduja",
+  "kuya-monaka",
+  "takopatie",
+  "millefeuille-specialite",
+  "rikuro-cheesecake",
+  "hanegumo-cheese",
+  "audrey-tokyo-box",
+  "awagen-wayo",
+  "chips-tips-milk-langue"
+ ]
+}

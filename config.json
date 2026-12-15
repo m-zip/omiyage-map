@@ -1,0 +1,27 @@
+{
+  "site_name": "限定みやげ地図",
+  "tagline": "その店・その駅でしか買えないお土産を、地図で探す",
+  "site_url": "https://sokodake.com",
+  "base_path": "",
+  "owner": "向",
+  "contact": "tamago15pack@gmail.com",
+  "lang": "ja",
+  "affiliate_enabled": true,
+  "stay_links": {
+    "tokyo": [
+      {
+        "label": "楽天トラベル：東京駅・銀座・秋葉原エリアの人気ホテルランキング",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/59366417.f2d78d96.59366418.c0bac502/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Franking%2Ftokyo%2FA_0007_0_0_0_0.html&m=https%3A%2F%2Ftravel.rakuten.co.jp%2Franking%2Ftokyo%2FA_0007_0_0_0_0.html"
+      }
+    ],
+    "osaka": [
+      {
+        "label": "楽天トラベル：大阪の人気ホテル・旅館ランキング",
+        "url": "https://hb.afl.rakuten.co.jp/hgc/59366417.f2d78d96.59366418.c0bac502/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Franking%2Fosaka%2F&m=https%3A%2F%2Ftravel.rakuten.co.jp%2Franking%2Fosaka%2F"
+      }
+    ]
+  },
+  "form_url": "https://forms.gle/PL3VDwr96cPR2YneA",
+  "rakuten_affiliate_id": "59366417.f2d78d96.59366418.c0bac502",
+  "custom_domain": "sokodake.com"
+}
