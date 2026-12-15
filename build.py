@@ -148,27 +148,27 @@ pages = []  # sitemap 用 (lang, path)
 TRAIN_HUBS = {"tokyo-station", "shin-osaka", "haneda", "umeda"}
 SCENES = [
     {"id": "office", "emoji": "🏢", "name": "職場に配る", "title": "職場に配れる限定お土産（個包装・日持ち2週間以上）",
-     "lead": "個包装で、日持ちが2週間以上あるお土産を集めました。職場や大人数に配りやすいものです。",
+     "lead": "個包装で、日持ちが2週間以上あるお土産です。",
      "tips": ["人数より少し多めの個数を選ぶと安心です。", "常温で保存できるものなら、配るまで机の中に置いておけます。"],
      "f": lambda it: it["wrapped"] is True and (it["keep_days"] or 0) >= 14, "sort": lambda it: it["price_yen"] or 99999},
     {"id": "business", "emoji": "🤝", "name": "取引先・目上の人へ", "title": "取引先・目上の人に渡せる限定の手土産",
-     "lead": "きちんとした箱入りで、専門店や老舗のお菓子を集めました。「ここでしか買えない」ことが、話のきっかけにもなります。",
-     "tips": ["渡すまで日があくときは、日持ちを確かめておきましょう。", "お店で紙袋を1枚多めにもらっておくと、渡すときに使えます。", "相手の人数が多いときは、個包装で数が多めのものが喜ばれます。"],
+     "lead": "箱入りの、専門店や老舗のお菓子です。",
+     "tips": ["渡すまで日があくときは、日持ちを確かめておきましょう。", "お店で紙袋を1枚多めにもらっておくと、渡すときに使えます。", "相手の人数が多いときは、個包装で数の多いものが配りやすいです。"],
      "f": lambda it: it.get("formal"), "sort": lambda it: -(it["price_yen"] or 0)},
     {"id": "before-train", "emoji": "🚄", "name": "新幹線・飛行機の前に", "title": "新幹線・飛行機に乗る前に買える限定お土産",
      "lead": "東京駅・新大阪駅・羽田空港・大阪駅（梅田）で、乗る直前に買える限定みやげです。",
      "tips": ["東京駅のグランスタ東京は改札内なので、新幹線に乗る前でも外に出ずに買えます。", "人気の品は午前中に売り切れることがあります。帰りに買うつもりなら、行きに売り場を確かめておくと安心です。"],
      "f": lambda it: it["_spot"].get("hub") in TRAIN_HUBS and not (it["keep_days"] is not None and it["keep_days"] <= 1), "sort": lambda it: it["_spot"].get("hub")},
     {"id": "long-keep", "emoji": "📦", "name": "日持ちが長い", "title": "日持ちが1か月以上ある限定お土産",
-     "lead": "日持ちが30日以上あるお土産です。渡すまで日があくときや、遠くに送るときに向いています。",
+     "lead": "日持ちが30日以上あるお土産です。",
      "tips": ["日持ちは製造日から数えることが多く、買った日から数えると少し短くなります。"],
      "f": lambda it: (it["keep_days"] or 0) >= 30, "sort": lambda it: -(it["keep_days"] or 0)},
     {"id": "petit", "emoji": "🪙", "name": "1,000円以下", "title": "1,000円以下で買える限定お土産・プチギフト",
-     "lead": "1,000円以下で買える限定みやげです。ちょっとしたお礼や、自分へのお土産に。",
+     "lead": "1,000円以下で買える限定みやげです。",
      "tips": ["価格が「1個」のものは、好きな数だけ買えます。"],
      "f": lambda it: it["price_yen"] is not None and it["price_yen"] <= 1000, "sort": lambda it: it["price_yen"]},
     {"id": "eat-today", "emoji": "🔥", "name": "できたて・その日に食べる", "title": "できたて・その日のうちに食べたい限定グルメ",
-     "lead": "日持ちが3日以内の、できたてや生菓子です。自分用や、すぐに会う人へのお土産に。",
+     "lead": "日持ちが3日以内の、できたてや生菓子です。",
      "tips": ["保冷剤や保冷バッグを用意していくと、持ち帰りやすくなります。"],
      "f": lambda it: it["keep_days"] is not None and it["keep_days"] <= 3, "sort": lambda it: it["keep_days"]},
 ]
@@ -451,14 +451,14 @@ def build_index():
                  hit="해당", kinds="‘한정’의 종류", picks="지금 살 수 있는 한정 선물", cities="도시별로 보기")
     else:
         hero = f"""<p class="eyebrow">TOKYO ・ OSAKA</p>
-  <h1>その店でしか、<br>買えないものを。</h1>
-  <p class="lead">駅の改札内、百貨店の一店舗、老舗の本店。ここでしか手に入らないお土産を、買える場所ごとに地図にまとめています。</p>"""
+  <h1>東京と大阪の、<br>そこでしか買えないお土産</h1>
+  <p class="lead">駅の改札内や百貨店、老舗の本店でしか売っていないお土産を、買える場所ごとに地図にしました。</p>"""
         budget = '<option value="0">指定なし</option><option value="1000">1,000円以下</option><option value="2000">2,000円以下</option><option value="3000">3,000円以下</option>'
         keep_o = '<option value="0">指定なし</option><option value="3">3日以上</option><option value="7">7日以上</option><option value="30">30日以上</option>'
         L = dict(scene="用途から探す", hub="駅・空港・街から探す", near="近くのお店を探す",
                  near_text="今いる場所から近い順に、限定みやげが買えるお店を出します。位置情報はこのページの中だけで使い、どこにも送信・保存しません。",
                  near_btn="現在地から探す", area="エリア", type="限定の種類", all="すべて", budget="予算（1箱・1個あたり）", keep="日持ち", wrapped="個包装のみ",
-                 hit="該当", kinds="「限定」の種類について", picks="いま、手に入る限定", cities="街ごとに見る")
+                 hit="該当", kinds="「限定」の種類について", picks="いま買える限定品", cities="街ごとに見る")
     body = f"""
 <div class="hero-wrap">
   <section class="section hero">{hero}</section>
@@ -503,7 +503,7 @@ def build_index():
              body, leaflet=True, full_title=True)
     else:
         page("", f"{NAME()}｜東京・大阪の駅限定・店舗限定お土産マップ",
-             "東京駅・浅草・梅田・なんば・新大阪で、その店や駅でしか買えないお土産を地図で探せます。日持ち・予算・個包装で絞り込み可能。",
+             "東京駅・浅草・梅田・なんば・新大阪で、その店や駅でしか買えないお土産を地図で探せます。日持ち・予算・個包装で絞り込めます。",
              body, leaflet=True, full_title=True)
 
 
@@ -535,7 +535,7 @@ def build_city(c):
         page(f'{c["id"]}/', f'{name} 한정 선물 지도', f'{name}에서 그 가게나 역에서만 살 수 있는 선물 {n_items}개를 살 수 있는 곳별로 지도로 소개합니다. 가격·유통기한 포함.',
              body, cls=f'c-{c["id"]}', leaflet=True)
     else:
-        page(f'{c["id"]}/', f'{name}の限定お土産マップ', f'{name}で、その店や駅でしか買えないお土産{n_items}品を買える場所ごとに地図で紹介。価格・日持ち付き。',
+        page(f'{c["id"]}/', f'{name}の限定お土産マップ', f'{name}の、その店や駅でしか買えないお土産{n_items}品を、買える場所ごとに地図と一覧で。',
              body, cls=f'c-{c["id"]}', leaflet=True)
 
 
@@ -575,7 +575,7 @@ def build_spot(s):
         page(f'spot/{s["id"]}/', f'{sname} 한정 선물 {len(its)}선', f'{sname}({s["name"]})에서만 살 수 있는 선물. {names} 등. 가격과 유통기한 포함.',
              body, cls=f'c-{s["city"]}', leaflet=True)
     else:
-        page(f'spot/{s["id"]}/', f'{sname}の限定お土産{len(its)}選', f'{sname}（{s["area"]}）でしか買えない・買うべきお土産。{names}など。価格と日持ち付き。',
+        page(f'spot/{s["id"]}/', f'{sname}で買える限定みやげ（{len(its)}品）', f'{sname}（{s["area"]}）で買える限定みやげ{len(its)}品。{names}など。',
              body, cls=f'c-{s["city"]}', leaflet=True)
 
 
@@ -622,7 +622,7 @@ def build_item(it):
     src_html = "".join(f'<li><a href="{e(x["url"])}" target="_blank" rel="noopener" lang="ja">{e(x["title"])}</a></li>' for x in srcs)
     src_h = "정보 출처(일본어)" if ko else "情報の出典"
     src_note = ("이 정보는 공개된 소개 기사를 바탕으로 정리했습니다. 판매 상황은 바뀔 수 있으니 구매 전에 매장의 공식 정보를 확인하세요."
-                if ko else "ここに載せた情報は公開されている紹介記事をもとにしています。販売状況は変わることがあるので、購入前に店舗の公式情報を確認してください。")
+                if ko else "公開されている紹介記事や公式情報をもとに書いています。")
     photo_cap = f'{"촬영" if ko else "撮影"}：{e(CFG["owner"])}'
     body = f"""{crumbs([(T("home"), url()), (tr("cities", c, "name"), url(c["id"] + "/")), (sname, url("spot/" + s["id"] + "/")), (iname, None)])}
 <section class="section item-head">
@@ -648,9 +648,9 @@ def build_item(it):
              f'{iname}({it["name"]})은 {sname}에서 살 수 있는 {T(it["type"])} 선물입니다. {price_part}유통기한은 {keep or "매장에서 확인"}. {tr("items", it, "desc")[:60]}',
              body, cls=f'c-{c["id"]}', leaflet=True, image=it.get("_img"))
     else:
-        price_part = f'価格は{it["price"]}、' if it["price"] else ""
+        price_part = f'価格：{it["price"]}、' if it["price"] else ""
         page(f'item/{it["id"]}/', f'{iname}（{sname}）',
-             f'{iname}は{sname}で買える{T(it["type"])}のお土産。{price_part}日持ちは{keep or "店頭で確認"}。{it["desc"][:60]}',
+             f'{sname}の{iname}。{it["desc"][:70]}{"…" if len(it["desc"]) > 70 else ""} {price_part}日持ち：{keep or "店頭で確認"}',
              body, cls=f'c-{c["id"]}', leaflet=True, image=it.get("_img"))
 
 
@@ -679,7 +679,7 @@ def build_scenes():
 <section class="section"><h2>{"다른 용도로 찾기" if ko else "ほかの用途から探す"}</h2>{scene_chips(sc["id"])}</section>"""
         names = (", " if ko else "、").join(tr("items", it, "name") for it in its[:3])
         desc = (f'{tr_scene(sc, "lead")} {names} 등 {len(its)}개. 도쿄·오사카의 역 한정·매장 한정 선물 중에서 고를 수 있습니다.' if ko
-                else f'{sc["lead"]}{names}など{len(its)}品。東京・大阪の駅限定・店舗限定のお土産から選べます。')
+                else f'{sc["lead"]}{names}など{len(its)}品。')
         page(f'scene/{sc["id"]}/', tr_scene(sc, "title"), desc, body)
     more = "개 모두 보기" if ko else "品をすべて見る"
     body = f"""{crumbs([(T("home"), url()), (top, None)])}
@@ -722,7 +722,7 @@ def build_hubs():
             page(f'station/{h["id"]}/', f'{hn}에서 살 수 있는 한정 선물 {n}선', f'{hn}에서만 살 수 있는 선물 {n}개. {names} 등. 매장·영업시간·유통기한 포함.',
                  body, cls=f'c-{c["id"]}', leaflet=True)
         else:
-            page(f'station/{h["id"]}/', f'{hn}で買える限定お土産{n}選', f'{hn}でしか買えないお土産{n}品。{names}など。売り場・営業時間・日持ち付き。',
+            page(f'station/{h["id"]}/', f'{hn}で買える限定みやげ（{n}品）', f'{hn}でしか買えないお土産{n}品。{names}など。',
                  body, cls=f'c-{c["id"]}', leaflet=True)
     body = f"""{crumbs([(T("home"), url()), (top, None)])}
 <section class="section">
@@ -898,9 +898,13 @@ def build_all():
 
 
 def main():
+    # Google Search Console の確認用ファイル（docs/google*.html）は消さずに残す
+    keep = {f.name: f.read_bytes() for f in OUT.glob("google*.html")} if OUT.exists() else {}
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
+    for name, data in keep.items():
+        (OUT / name).write_bytes(data)
     shutil.copytree(ROOT / "assets", OUT / "assets")
     n_photo = process_photos()
     build_all()
