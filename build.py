@@ -147,27 +147,27 @@ pages = []  # sitemap 用 (lang, path)
 # 用途（シーン）別ページの定義（文言は日本語。韓国語は data/ko.json の scenes）
 TRAIN_HUBS = {"tokyo-station", "shin-osaka", "haneda", "umeda"}
 SCENES = [
-    {"id": "office", "emoji": "🏢", "name": "職場に配る", "title": "職場に配れる限定お土産（個包装・日持ち2週間以上）",
+    {"id": "office", "seo": {"ja": "職場に配れる、", "ko": "직장에 나눠 줄 수 있는, "}, "emoji": "🏢", "name": "職場に配る", "title": "職場に配れる限定お土産（個包装・日持ち2週間以上）",
      "lead": "個包装で、日持ちが2週間以上あるお土産です。",
      "tips": ["人数より少し多めの個数を選ぶと安心です。", "常温で保存できるものなら、配るまで机の中に置いておけます。"],
      "f": lambda it: it["wrapped"] is True and (it["keep_days"] or 0) >= 14, "sort": lambda it: it["price_yen"] or 99999},
-    {"id": "business", "emoji": "🤝", "name": "取引先・目上の人へ", "title": "取引先・目上の人に渡せる限定の手土産",
+    {"id": "business", "seo": {"ja": "取引先・目上の人に渡せる、", "ko": "거래처·윗사람에게 건넬 수 있는, "}, "emoji": "🤝", "name": "取引先・目上の人へ", "title": "取引先・目上の人に渡せる限定の手土産",
      "lead": "箱入りの、専門店や老舗のお菓子です。",
      "tips": ["渡すまで日があくときは、日持ちを確かめておきましょう。", "お店で紙袋を1枚多めにもらっておくと、渡すときに使えます。", "相手の人数が多いときは、個包装で数の多いものが配りやすいです。"],
      "f": lambda it: it.get("formal"), "sort": lambda it: -(it["price_yen"] or 0)},
-    {"id": "before-train", "emoji": "🚄", "name": "新幹線・飛行機の前に", "title": "新幹線・飛行機に乗る前に買える限定お土産",
+    {"id": "before-train", "seo": {"ja": "新幹線・飛行機に乗る前に、", "ko": "신칸센·비행기 타기 전에, "}, "emoji": "🚄", "name": "新幹線・飛行機の前に", "title": "新幹線・飛行機に乗る前に買える限定お土産",
      "lead": "東京駅・新大阪駅・羽田空港・大阪駅（梅田）で、乗る直前に買える限定みやげです。",
      "tips": ["東京駅のグランスタ東京は改札内なので、新幹線に乗る前でも外に出ずに買えます。", "人気の品は午前中に売り切れることがあります。帰りに買うつもりなら、行きに売り場を確かめておくと安心です。"],
      "f": lambda it: it["_spot"].get("hub") in TRAIN_HUBS and not (it["keep_days"] is not None and it["keep_days"] <= 1), "sort": lambda it: it["_spot"].get("hub")},
-    {"id": "long-keep", "emoji": "📦", "name": "日持ちが長い", "title": "日持ちが1か月以上ある限定お土産",
+    {"id": "long-keep", "seo": {"ja": "日持ち1か月以上、", "ko": "유통기한 1개월 이상, "}, "emoji": "📦", "name": "日持ちが長い", "title": "日持ちが1か月以上ある限定お土産",
      "lead": "日持ちが30日以上あるお土産です。",
      "tips": ["日持ちは製造日から数えることが多く、買った日から数えると少し短くなります。"],
      "f": lambda it: (it["keep_days"] or 0) >= 30, "sort": lambda it: -(it["keep_days"] or 0)},
-    {"id": "petit", "emoji": "🪙", "name": "1,000円以下", "title": "1,000円以下で買える限定お土産・プチギフト",
+    {"id": "petit", "seo": {"ja": "1,000円以下、", "ko": "1,000엔 이하, "}, "emoji": "🪙", "name": "1,000円以下", "title": "1,000円以下で買える限定お土産・プチギフト",
      "lead": "1,000円以下で買える限定みやげです。",
      "tips": ["価格が「1個」のものは、好きな数だけ買えます。"],
      "f": lambda it: it["price_yen"] is not None and it["price_yen"] <= 1000, "sort": lambda it: it["price_yen"]},
-    {"id": "eat-today", "emoji": "🔥", "name": "できたて・その日に食べる", "title": "できたて・その日のうちに食べたい限定グルメ",
+    {"id": "eat-today", "seo": {"ja": "できたて・その日に食べる、", "ko": "갓 만든 것·당일 먹기, "}, "emoji": "🔥", "name": "できたて・その日に食べる", "title": "できたて・その日のうちに食べたい限定グルメ",
      "lead": "日持ちが3日以内の、できたてや生菓子です。",
      "tips": ["保冷剤や保冷バッグを用意していくと、持ち帰りやすくなります。"],
      "f": lambda it: it["keep_days"] is not None and it["keep_days"] <= 3, "sort": lambda it: it["keep_days"]},
@@ -293,6 +293,48 @@ def form_box(label=None):
         return ""
     return (f'<div class="formbox"><p>{T("form_text")}</p>'
             f'<a class="btn" href="{e(FORM)}" target="_blank" rel="noopener">{e(label or T("form_btn"))} ↗</a></div>')
+
+
+# ---------------------------------------------------------------- ページのタイトルと説明文
+def only_items(its):
+    """「通販なし・その店限定」と言える品だけ（地域限定・地元の名物・通販リンクのある品は数えない）"""
+    return [it for it in its if it["type"] == "only" and not it.get("online")]
+
+
+def seo_names(its, n=3):
+    return (", " if LANG == "ko" else "、").join(tr("items", it, "name") for it in its[:n])
+
+
+def seo(place, its, spot=False):
+    """「◯◯でしか買えないお土産N選｜通販なし・その店限定の地図」の形の (タイトル, 説明文)。N は件数から自動で決まる"""
+    ko = LANG == "ko"
+    only = only_items(its)
+    n, total = len(only), len(its)
+    if ko:
+        tail = "매장·가격" if spot else "지도"
+        info = "살 수 있는 매장 지도, 가격, 유통기한 포함."
+        if n >= 2:
+            rest = f" 지역 한정·현지 명물 {total - n}개도 함께 소개합니다." if total > n else ""
+            return (f"{place}에서만 살 수 있는 선물 {n}선｜온라인 판매 없음·매장 한정 {tail}",
+                    f"{place}에서만 살 수 있고 온라인에서는 팔지 않는 선물 {n}선. {seo_names(only)} 등. {info}{rest}")
+        if n == total == 1:
+            return (f"{place}에서만 살 수 있는 선물 ‘{seo_names(only)}’｜온라인 판매 없음·매장 한정 {tail}",
+                    f"{place}에서만 살 수 있고 온라인에서는 팔지 않는 선물 ‘{seo_names(only)}’. {info}")
+        what = f"{total}선" if total > 1 else f"‘{seo_names(its)}’"
+        return (f"{place}에서 살 수 있는 선물 {what}｜지역 한정·현지 명물 {tail}",
+                f"{place}에서 살 수 있는 지역 한정·현지 명물 선물 {what}. {seo_names(its) + ' 등. ' if total > 1 else ''}{info}")
+    tail = "売り場と価格" if spot else "地図"
+    info = "買える店の地図・価格・日持ちつき。"
+    if n >= 2:
+        rest = f"地域限定や地元の名物{total - n}品も載せています。" if total > n else ""
+        return (f"{place}でしか買えないお土産{n}選｜通販なし・その店限定の{tail}",
+                f"{place}でしか買えない、通販なしのお土産{n}選。{seo_names(only)}など。{info}{rest}")
+    if n == total == 1:
+        return (f"{place}でしか買えないお土産「{seo_names(only)}」｜通販なし・その店限定の{tail}",
+                f"{place}でしか買えない、通販なしのお土産「{seo_names(only)}」。{info}")
+    what = f"{total}選" if total > 1 else f"「{seo_names(its)}」"
+    return (f"{place}で買えるお土産{what}｜地域限定・地元の名物の{tail}",
+            f"{place}で買える、地域限定や地元の名物のお土産{what}。{seo_names(its) + 'など。' if total > 1 else ''}{info}")
 
 
 def map_block(map_id, spot_list, numbered=True, small=False):
@@ -497,14 +539,8 @@ def build_index():
   <h2>{L["kinds"]}</h2>
   <dl class="kinds">{"".join(f'<dt>{tag(k)}</dt><dd>{e(T("help_" + k))}</dd>' for k in ("only", "area", "meibutsu"))}</dl>
 </section>"""
-    if ko:
-        page("", "한정 기념품 지도｜도쿄·오사카 역 한정·매장 한정 일본 선물",
-             "도쿄역·아사쿠사·긴자·우메다·난바·신오사카에서 그 가게나 역에서만 살 수 있는 일본 선물을 지도로 찾을 수 있습니다. 유통기한·예산·개별 포장으로 검색 가능.",
-             body, leaflet=True, full_title=True)
-    else:
-        page("", f"{NAME()}｜東京・大阪の駅限定・店舗限定お土産マップ",
-             "東京駅・浅草・梅田・なんば・新大阪で、その店や駅でしか買えないお土産を地図で探せます。日持ち・予算・個包装で絞り込めます。",
-             body, leaflet=True, full_title=True)
+    title, desc = seo("도쿄·오사카" if ko else "東京・大阪", items)
+    page("", title, desc, body, leaflet=True, full_title=True)
 
 
 # ---------------------------------------------------------------- エリア
@@ -531,12 +567,8 @@ def build_city(c):
   <section class="spots">{''.join(spot_block(s, i) for i, s in enumerate(ss, 1))}</section>
 </div>
 {stay_html}"""
-    if ko:
-        page(f'{c["id"]}/', f'{name} 한정 선물 지도', f'{name}에서 그 가게나 역에서만 살 수 있는 선물 {n_items}개를 살 수 있는 곳별로 지도로 소개합니다. 가격·유통기한 포함.',
-             body, cls=f'c-{c["id"]}', leaflet=True)
-    else:
-        page(f'{c["id"]}/', f'{name}の限定お土産マップ', f'{name}の、その店や駅でしか買えないお土産{n_items}品を、買える場所ごとに地図と一覧で。',
-             body, cls=f'c-{c["id"]}', leaflet=True)
+    title, desc = seo(tr("cities", c, "short"), [it for s in ss for it in spot_items[s["id"]]])
+    page(f'{c["id"]}/', title, desc, body, cls=f'c-{c["id"]}', leaflet=True, full_title=True)
 
 
 # ---------------------------------------------------------------- 店
@@ -545,7 +577,6 @@ def build_spot(s):
     c = cities[s["city"]]
     its = spot_items[s["id"]]
     sname = tr("spots", s, "name")
-    names = ("、" if not ko else ", ").join(tr("items", i, "name") for i in its[:3])
     note = tr("spots", s, "note")
     note = f'<p class="note">{e(note)}</p>' if note else ""
     access = tr("spots", s, "access")
@@ -571,12 +602,8 @@ def build_spot(s):
     <ul class="items spot">{''.join(f'<li><a href="{url("spot/" + o["id"] + "/")}">{e(tr("spots", o, "name"))}</a><span class="price">{T("items_n", n=len(spot_items[o["id"]]))}</span></li>' for o in others)}</ul>
   </section>
 </div>"""
-    if ko:
-        page(f'spot/{s["id"]}/', f'{sname} 한정 선물 {len(its)}선', f'{sname}({s["name"]})에서만 살 수 있는 선물. {names} 등. 가격과 유통기한 포함.',
-             body, cls=f'c-{s["city"]}', leaflet=True)
-    else:
-        page(f'spot/{s["id"]}/', f'{sname}で買える限定みやげ（{len(its)}品）', f'{sname}（{s["area"]}）で買える限定みやげ{len(its)}品。{names}など。',
-             body, cls=f'c-{s["city"]}', leaflet=True)
+    title, desc = seo(sname, its, spot=True)
+    page(f'spot/{s["id"]}/', title, desc, body, cls=f'c-{s["city"]}', leaflet=True, full_title=True)
 
 
 # ---------------------------------------------------------------- 商品
@@ -642,16 +669,21 @@ def build_item(it):
 <section class="section prose"><h2>{src_h}</h2><ul>{src_html}</ul>
 <p class="note">{src_note}</p>
 {form_box(T("form_err"))}</section>"""
+    city = tr("cities", c, "short")
+    is_only = bool(only_items([it]))
+    text = tr("items", it, "desc")
     if ko:
-        price_part = f'가격은 {price_of(it)}, ' if it["price"] else ""
-        page(f'item/{it["id"]}/', f'{iname}({sname})',
-             f'{iname}({it["name"]})은 {sname}에서 살 수 있는 {T(it["type"])} 선물입니다. {price_part}유통기한은 {keep or "매장에서 확인"}. {tr("items", it, "desc")[:60]}',
-             body, cls=f'c-{c["id"]}', leaflet=True, image=it.get("_img"))
+        kind = {"only": "매장 한정 선물", "area": "지역 한정 선물", "meibutsu": "명물 선물"}[it["type"]]
+        title = (f'{iname}｜{sname}에서만 살 수 있는 선물·온라인 판매 없음' if is_only else f'{iname}｜{city} {kind}({sname})')
+        head = (f'{sname}에서만 살 수 있고 온라인에서는 팔지 않는 선물 ‘{iname}’({it["name"]}).' if is_only
+                else f'{sname}에서 살 수 있는 {city} {kind} ‘{iname}’({it["name"]}).')
+        desc = f'{head} {text[:60]}{"…" if len(text) > 60 else ""} {f"가격: {price_of(it)}, " if it["price"] else ""}유통기한: {keep or "매장에서 확인"}'
     else:
-        price_part = f'価格：{it["price"]}、' if it["price"] else ""
-        page(f'item/{it["id"]}/', f'{iname}（{sname}）',
-             f'{sname}の{iname}。{it["desc"][:70]}{"…" if len(it["desc"]) > 70 else ""} {price_part}日持ち：{keep or "店頭で確認"}',
-             body, cls=f'c-{c["id"]}', leaflet=True, image=it.get("_img"))
+        kind = {"only": "店舗限定のお土産", "area": "地域限定のお土産", "meibutsu": "名物のお土産"}[it["type"]]
+        title = (f'{iname}｜{sname}でしか買えないお土産・通販なし' if is_only else f'{iname}｜{city}の{kind}（{sname}）')
+        head = (f'{sname}でしか買えない、通販なしのお土産「{iname}」。' if is_only else f'{sname}で買える{city}の{kind}「{iname}」。')
+        desc = f'{head}{text[:70]}{"…" if len(text) > 70 else ""} {f"価格：{price_of(it)}、" if it["price"] else ""}日持ち：{keep or "店頭で確認"}'
+    page(f'item/{it["id"]}/', title, desc, body, cls=f'c-{c["id"]}', leaflet=True, full_title=True, image=it.get("_img"))
 
 
 # ---------------------------------------------------------------- 用途（シーン）別
@@ -677,10 +709,8 @@ def build_scenes():
 <section class="section prose"><h2>{"고를 때의 포인트" if ko else "選ぶときのポイント"}</h2><ul>{tips}</ul></section>
 {aff}
 <section class="section"><h2>{"다른 용도로 찾기" if ko else "ほかの用途から探す"}</h2>{scene_chips(sc["id"])}</section>"""
-        names = (", " if ko else "、").join(tr("items", it, "name") for it in its[:3])
-        desc = (f'{tr_scene(sc, "lead")} {names} 등 {len(its)}개. 도쿄·오사카의 역 한정·매장 한정 선물 중에서 고를 수 있습니다.' if ko
-                else f'{sc["lead"]}{names}など{len(its)}品。')
-        page(f'scene/{sc["id"]}/', tr_scene(sc, "title"), desc, body)
+        title, desc = seo("도쿄·오사카" if ko else "東京・大阪", its)
+        page(f'scene/{sc["id"]}/', sc["seo"][LANG] + title, sc["seo"][LANG] + desc, body, full_title=True)
     more = "개 모두 보기" if ko else "品をすべて見る"
     body = f"""{crumbs([(T("home"), url()), (top, None)])}
 <section class="section">
@@ -689,10 +719,9 @@ def build_scenes():
   {scene_chips()}
 </section>
 {''.join(f'<section class="section"><h2><a href="{url("scene/" + sc["id"] + "/")}">{e(tr_scene(sc, "title"))}</a></h2><p class="lead">{e(tr_scene(sc, "lead"))}</p><div class="cards">{"".join(item_card(it) for it in sc["items"][:3])}</div><p><a class="btn" href="{url("scene/" + sc["id"] + "/")}">{len(sc["items"])}{more}</a></p></section>' for sc in SCENES)}"""
-    if ko:
-        page("scene/", "용도별 한정 선물", "직장에 나눠 줄 선물, 거래처 선물, 신칸센 타기 전, 유통기한이 긴 것 등 상황에 맞춰 도쿄·오사카의 한정 선물을 찾을 수 있습니다.", body)
-    else:
-        page("scene/", "用途から探す限定お土産", "職場に配る、取引先への手土産、新幹線の前に、日持ちが長いものなど、場面に合わせて東京・大阪の限定お土産を探せます。", body)
+    title, desc = seo("도쿄·오사카" if ko else "東京・大阪", items)
+    pre = "용도별로 고르는, " if ko else "用途から選ぶ、"
+    page("scene/", pre + title, pre + desc, body, full_title=True)
 
 
 # ---------------------------------------------------------------- 駅・街
@@ -717,23 +746,17 @@ def build_hubs():
   <section class="spots">{''.join(spot_block(s, i) for i, s in enumerate(ss, 1))}</section>
 </div>
 <section class="section"><h2>{e(tr("cities", c, "short"))}{"의 다른 역·지역" if ko else "のほかの駅・街"}</h2>{hub_chips(c["id"])}</section>"""
-        names = (", " if ko else "、").join(tr("items", it, "name") for it in all_its[:3])
-        if ko:
-            page(f'station/{h["id"]}/', f'{hn}에서 살 수 있는 한정 선물 {n}선', f'{hn}에서만 살 수 있는 선물 {n}개. {names} 등. 매장·영업시간·유통기한 포함.',
-                 body, cls=f'c-{c["id"]}', leaflet=True)
-        else:
-            page(f'station/{h["id"]}/', f'{hn}で買える限定みやげ（{n}品）', f'{hn}でしか買えないお土産{n}品。{names}など。',
-                 body, cls=f'c-{c["id"]}', leaflet=True)
+        title, desc = seo(hn, all_its)
+        page(f'station/{h["id"]}/', title, desc, body, cls=f'c-{c["id"]}', leaflet=True, full_title=True)
     body = f"""{crumbs([(T("home"), url()), (top, None)])}
 <section class="section">
   <h1>{top}</h1>
   <p class="lead">{"가려는 역이나 지역에서 살 수 있는 한정 선물을 찾을 수 있습니다." if ko else "行く予定の駅や街から、そこで買える限定みやげを探せます。"}</p>
   {hub_chips()}
 </section>"""
-    if ko:
-        page("station/", "역·공항·지역별 한정 선물", "도쿄역·하네다 공항·시부야·긴자·아사쿠사, 신오사카역·우메다·난바 등 역과 지역별로 살 수 있는 한정 선물을 정리했습니다.", body)
-    else:
-        page("station/", "駅・空港・街から探す限定お土産", "東京駅・羽田空港・渋谷・銀座・浅草、新大阪駅・梅田・なんばなど、駅や街ごとに買える限定お土産をまとめています。", body)
+    title, desc = seo("도쿄·오사카" if ko else "東京・大阪", items)
+    pre = "역·지역별로 찾는, " if ko else "駅・街から探す、"
+    page("station/", pre + title, pre + desc, body, full_title=True)
 
 
 # ---------------------------------------------------------------- 買い物リスト
@@ -790,9 +813,10 @@ def build_chains():
 </section>
 {secs}
 {form_box("チェーンの情報を送る")}"""
-    page("chains/", "関西にしかないチェーン・関東にしかないチェーン",
-         "関西にしかないチェーン（551蓬莱・北極星など）と、関東にしかないチェーン（崎陽軒・日高屋など）を、名物と店のあるエリアつきで紹介。",
-         body, bilingual=False)
+    n = len(CHAINS["chains"])
+    page("chains/", f"関西・関東にしかないチェーン店{n}選｜その地方限定の名物と店のあるエリア",
+         f"関西にしかないチェーン（551蓬莱・北極星など）と、関東にしかないチェーン（崎陽軒・日高屋など）{n}選。名物と店のあるエリアつき。",
+         body, bilingual=False, full_title=True)
 
 
 # ---------------------------------------------------------------- 固定ページ
