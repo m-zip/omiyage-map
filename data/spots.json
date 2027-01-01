@@ -502,6 +502,60 @@
     "closed": [],
     "holiday_closed": false
    }
+  },
+  {
+   "id": "tokyo-gift-palette",
+   "city": "tokyo",
+   "hub": "tokyo-station",
+   "name": "東京ギフトパレット",
+   "sub": "JR東京駅 八重洲北口 改札外",
+   "area": "千代田区丸の内1-9-1 東京駅一番街1階",
+   "lat": 35.682,
+   "lng": 139.7685,
+   "q": "東京ギフトパレット",
+   "access": "JR東京駅 八重洲北口の改札を出てすぐ（改札外なので入場券はいらない）",
+   "hours": {
+    "text": "平日 9:30〜20:30／土日祝 9:00〜20:30",
+    "closed": [],
+    "holiday_closed": false
+   },
+   "note": "改札の外にあるので、電車に乗らなくても買えます。"
+  },
+  {
+   "id": "shiseido-parlour-ginza",
+   "city": "tokyo",
+   "hub": "ginza",
+   "name": "資生堂パーラー 銀座本店ショップ",
+   "sub": "銀座",
+   "area": "中央区銀座8-8-3 東京銀座資生堂ビル1階",
+   "lat": 35.6693,
+   "lng": 139.7608,
+   "q": "資生堂パーラー 銀座本店ショップ",
+   "access": "地下鉄銀座駅・新橋駅から歩いて数分",
+   "hours": {
+    "text": "営業時間は来店前に確認",
+    "closed": [],
+    "holiday_closed": false
+   },
+   "note": "赤い外観の東京銀座資生堂ビルの1階。千鳥格子の箱が銀座本店ショップ限定品の目印です。"
+  },
+  {
+   "id": "eitaro-nihonbashi",
+   "city": "tokyo",
+   "hub": "nihonbashi",
+   "name": "榮太樓總本鋪 日本橋本店",
+   "sub": "日本橋",
+   "area": "中央区日本橋1-2-5",
+   "lat": 35.6833,
+   "lng": 139.7735,
+   "q": "榮太樓總本鋪 日本橋本店",
+   "access": "地下鉄日本橋駅からすぐ",
+   "hours": {
+    "text": "営業時間は来店前に確認",
+    "closed": [],
+    "holiday_closed": false
+   },
+   "note": "1857年から日本橋に店を構える和菓子の老舗。本店限定品は販売する曜日が決まっているものがあるので、確認してから行くのがおすすめです。"
   }
  ],
  "items": [
@@ -1515,6 +1569,312 @@
    "src": "rakuten-shinosaka,macaroni-shinosaka",
    "checked": "2026-12-13",
    "formal": false
+  },
+  {
+   "id": "dros-financier-camembert",
+   "spot": "gransta-tokyo",
+   "name": "フィナンシェ〔カマンベール&レモン〕",
+   "shop": "THE DROS",
+   "price": "1,296円 / 5個",
+   "price_yen": 1296,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": true,
+   "type": "only",
+   "formal": false,
+   "desc": "チーズと木の実のお菓子の専門店の、カマンベールとレモンのフィナンシェ。2026年10月に形がふっくらしたものに変わりました。THE DROSのお店はグランスタ東京の改札内にあります。",
+   "where": "改札内 地下1階 銀の鈴エリア",
+   "src": "appbank-dros,bestcalendar-dros",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "dros-sand-cookie",
+   "spot": "gransta-tokyo",
+   "name": "サンドクッキー〔マスカルポーネ&ヘーゼルナッツ〕",
+   "shop": "THE DROS",
+   "price": "2,808円 / 18個",
+   "price_yen": 2808,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": true,
+   "type": "only",
+   "formal": true,
+   "desc": "ヘーゼルナッツと宮古島の雪塩を練り込んだクッキーで、マスカルポーネ風味のチョコをはさんだもの。ブランドでいちばん人気の品です。",
+   "where": "改札内 地下1階 銀の鈴エリア",
+   "src": "ascii-dros,sokonomi-tokyo",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "miyuka-azuki-safure",
+   "spot": "gransta-tokyo",
+   "name": "あずき沙風練",
+   "shop": "MIYUKA",
+   "price": "3,080円 / 12個",
+   "price_yen": 3080,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": true,
+   "type": "only",
+   "formal": true,
+   "desc": "北海道産あずきの甘納豆を粉にして練ったあずきクリームを、カマルグの塩を隠し味にしたサブレではさんだクッキーサンド。唐花模様の缶入りで、目上の人への手土産に向いています。京都の「おたべ」の会社が手がけるブランドです。",
+   "where": "改札内 地下1階 銀の鈴エリア",
+   "src": "rurubu-miyuka,livedoor-otona",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "miyuka-anko-baum",
+   "spot": "gransta-tokyo",
+   "name": "あんことばうむ",
+   "shop": "MIYUKA",
+   "price": "1,890円",
+   "price_yen": 1890,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": true,
+   "type": "only",
+   "formal": false,
+   "desc": "あんことバウムクーヘンを別々に包んだ、東京駅限定のお菓子。食べる直前に合わせます。",
+   "where": "改札内 地下1階 銀の鈴エリア",
+   "src": "santatsu-miyuka",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "mikadoya-toriko-tokyo",
+   "spot": "gransta-tokyo",
+   "name": "とりこ東京",
+   "shop": "御門屋TOKYO",
+   "price": "1,296円 / 6袋",
+   "price_yen": 1296,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": true,
+   "type": "only",
+   "formal": false,
+   "desc": "目黒で70年以上続く揚げまんじゅうの店の、東京駅限定のひとくちサイズ。1袋に白あん・こし餡・胡麻の3個入りで、銀の鈴をモチーフにした箱です。個包装なので職場にも配りやすいです。",
+   "where": "改札内 地下1階",
+   "src": "santatsu-mikadoya",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "butter-butler-millefeuille",
+   "spot": "tokyo-gift-palette",
+   "name": "バターミルフィユ",
+   "shop": "バターバトラー",
+   "price": "1,620円 / 5個",
+   "price_yen": 1620,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": true,
+   "type": "only",
+   "formal": false,
+   "desc": "発酵バターのバタークリームを、キャラメリゼしたパイではさんだお菓子。バターバトラーの東京ギフトパレット店だけで売っていて、店でいちばん人気の品です。",
+   "where": "東京駅一番街1階",
+   "src": "nlab-butterbutler,gltjp-butterbutler",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "shiseido-petit-four-sec",
+   "spot": "shiseido-parlour-ginza",
+   "name": "プティ フール セック プティ",
+   "shop": "資生堂パーラー",
+   "price": "2,160円 / 25個",
+   "price_yen": 2160,
+   "keep": "製造日から常温で30日",
+   "keep_days": 30,
+   "wrapped": null,
+   "type": "only",
+   "formal": true,
+   "desc": "資生堂パーラーの焼き菓子を小さな缶に詰め合わせた、銀座本店ショップ限定の品。千鳥格子のパッケージが目印です。",
+   "where": "1階",
+   "src": "cotrip-shiseido,baila-shiseido",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "shiseido-hanatsubaki-chocolat",
+   "spot": "shiseido-parlour-ginza",
+   "name": "花椿ショコラ",
+   "shop": "資生堂パーラー",
+   "price": "1個 270円",
+   "price_yen": 270,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": null,
+   "type": "only",
+   "formal": false,
+   "desc": "花椿の形のショコラ。ふだんは銀座本店ショップだけで売っている品で、好きな味を選んで箱に詰められます。",
+   "where": "1階",
+   "src": "enjoytokyo-shiseido,fashionpress-shiseido,sokonomi-tokyo",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "shiseido-special-cheesecake",
+   "spot": "shiseido-parlour-ginza",
+   "name": "スペシャルチーズケーキ",
+   "shop": "資生堂パーラー",
+   "price": "3,780円",
+   "price_yen": 3780,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": false,
+   "type": "only",
+   "formal": true,
+   "desc": "銀座本店ショップ限定のチーズケーキ。予約はできないので、店頭で買います。",
+   "where": "1階",
+   "src": "enjoytokyo-shiseido,sokonomi-tokyo",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "eitaro-tamadare",
+   "spot": "eitaro-nihonbashi",
+   "name": "玉だれ",
+   "shop": "榮太樓總本鋪",
+   "price": "1本 1,566円",
+   "price_yen": 1566,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": null,
+   "type": "only",
+   "formal": true,
+   "desc": "伊豆の本わさびをすりおろして作ったあんを、求肥で巻いた和菓子。明治10年代に榮太樓が生み出した、わさびを使う珍しいお菓子です。本店限定で、売る曜日が決まっています。",
+   "where": "",
+   "src": "santatsu-eitaro,eitaro-tamadare",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "tmcf-milk-cheese-busse",
+   "spot": "haneda-airport",
+   "name": "ミルクチーズブッセ",
+   "shop": "東京ミルクチーズ工場",
+   "price": "1,296円 / 4個",
+   "price_yen": 1296,
+   "keep": "約3週間",
+   "keep_days": 21,
+   "wrapped": true,
+   "type": "only",
+   "formal": false,
+   "desc": "北海道産小麦のブッセで、カマンベールチーズのクリームをはさんだお菓子。羽田空港の第1・第2ターミナルにある東京ミルクチーズ工場の4店だけで売っていて、通販もありません。",
+   "where": "第1ターミナル 特選洋菓子館／第2ターミナル 東京食賓館 ほか",
+   "src": "gltjp-tmcf,allabout-haneda",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "milli-milli-millefeuille",
+   "spot": "isetan-shinjuku",
+   "name": "ミルフィユ",
+   "shop": "MILLI MILLI",
+   "price": "1,620円 / 6個〜",
+   "price_yen": 1620,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": true,
+   "type": "only",
+   "formal": true,
+   "desc": "648層のパイを3枚重ねた、計1944層のミルフィユ。抹茶ピスターシュ・柚子ヴァニーユ・檸檬ノワゼットの3つの味があります。MILLI MILLIは2026年5月に伊勢丹新宿店だけに開いたブランドです。",
+   "where": "本館地下1階",
+   "src": "fashionsnap-millimilli,macaroni-millimilli",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "hato-sable-isetan-can",
+   "spot": "isetan-shinjuku",
+   "name": "鳩サブレー 伊勢丹新宿店限定缶",
+   "shop": "豊島屋",
+   "price": "3,867円",
+   "price_yen": 3867,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": true,
+   "type": "only",
+   "formal": true,
+   "desc": "鎌倉の鳩サブレーを、伊勢丹新宿店の建物と、おしゃれをした鳩たちを描いた限定の缶に詰めたもの。中身は定番の鳩サブレーです。",
+   "where": "",
+   "src": "nlab-hato",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "echire-omelette-beurre",
+   "spot": "hankyu-umeda",
+   "name": "オムレット・ブール",
+   "shop": "エシレ・マルシェ オ ブール",
+   "price": "843円 / 2個",
+   "price_yen": 843,
+   "keep": "要冷蔵",
+   "keep_days": null,
+   "wrapped": false,
+   "type": "only",
+   "formal": false,
+   "desc": "エシレバターのバタークリームを、ふわふわの生地で包んだオムレット。エシレの関西でただ一つの専門店の品で、受け取りは予約制です（店頭販売をしている時間もあります）。",
+   "where": "地下2階",
+   "src": "precious-echire,zaikei-echire,sokonomi-osaka",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "dore-tuile-sand",
+   "spot": "hankyu-umeda",
+   "name": "ドレ・チュイールサンド",
+   "shop": "ドレ",
+   "price": "1,188円 / 5個",
+   "price_yen": 1188,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": null,
+   "type": "only",
+   "formal": false,
+   "desc": "千葉県八街の殻付きピーナッツを使うお菓子の店で、アーモンドのチュイールでピーナッツチョコのクリームをはさんだもの。店は全国で阪急うめだ本店の1店だけです。",
+   "where": "",
+   "src": "prtimes-dore,sokonomi-osaka",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "caramel-crown-melty-crown",
+   "spot": "hankyu-umeda",
+   "name": "メルティクラウン",
+   "shop": "THE CARAMEL CROWN",
+   "price": "1,998円 / 3個",
+   "price_yen": 1998,
+   "keep": "要冷蔵",
+   "keep_days": null,
+   "wrapped": null,
+   "type": "only",
+   "formal": false,
+   "desc": "キャラメル・チーズケーキ・タルトを重ねた冷蔵のお菓子。10時と17時に数量限定で並び、1人2箱までです。",
+   "where": "地下1階",
+   "src": "sokonomi-osaka,bestcalendar-caramelcrown",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "drooly-cookie-camembert",
+   "spot": "hanshin-umeda",
+   "name": "クッキー〔カマンベール with ハニー〕",
+   "shop": "DROOLY",
+   "price": "1,080円 / 10枚（20枚 2,160円）",
+   "price_yen": 1080,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": true,
+   "type": "only",
+   "formal": false,
+   "desc": "チーズとはちみつのお菓子のブランドDROOLYの、カマンベールとはちみつのクッキー。店は阪神梅田本店だけです。",
+   "where": "地下1階 食の阪神",
+   "src": "baila-drooly",
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "custa-caramel-galette",
+   "spot": "hanshin-umeda",
+   "name": "キャラメル ガレット",
+   "shop": "CUSTA（モロゾフ）",
+   "price": "1,080円 / 8個",
+   "price_yen": 1080,
+   "keep": "",
+   "keep_days": null,
+   "wrapped": null,
+   "type": "only",
+   "formal": false,
+   "desc": "神戸のモロゾフが手がけるカスタードスイーツの店の、ほろ苦いキャラメルをはさんだガレット。かわいい缶入りで、店は阪神梅田本店だけです。",
+   "where": "地下1階",
+   "src": "enjoyosaka-custa",
+   "checked": "2027-01-01"
   }
  ],
  "sources": {
@@ -1641,6 +2001,118 @@
   "levecolle-hanshin": {
    "title": "「阪神梅田本店でしか買えない限定お土産」（2026年8月更新）",
    "url": "https://store.levecolle.co.jp/blogs/review/hanshin-umeda-sweets"
+  },
+  "appbank-dros": {
+   "title": "AppBank「THE DROS 東京駅限定」（2023年6月）",
+   "url": "https://www.appbank.net/2023/06/25/casual-food/2496760.php"
+  },
+  "bestcalendar-dros": {
+   "title": "ベストカレンダー「THE DROS 迎春アソートボックス」（2026年12月）",
+   "url": "https://bestcalendar.jp/press/172223"
+  },
+  "ascii-dros": {
+   "title": "週刊アスキー「THE DROS」",
+   "url": "https://weekly.ascii.jp/elem/000/004/315/4315836/"
+  },
+  "sokonomi-tokyo": {
+   "title": "ソコノミ「東京でしか買えないお土産32選」",
+   "url": "https://sokonomi.com/"
+  },
+  "sokonomi-osaka": {
+   "title": "ソコノミ「大阪でしか買えないお土産」",
+   "url": "https://sokonomi.com/"
+  },
+  "rurubu-miyuka": {
+   "title": "るるぶ&more.「大切な方へ贈りたい東京土産7選」",
+   "url": "https://rurubu.jp/andmore/article/15148"
+  },
+  "livedoor-otona": {
+   "title": "livedoorニュース「絶対にハズさない大人の手土産10選【東京駅の手土産 最強カタログ】」",
+   "url": "https://news.livedoor.com/article/detail/33160282/"
+  },
+  "santatsu-miyuka": {
+   "title": "さんたつ「MIYUKA」",
+   "url": "https://san-tatsu.jp/articles/284731/"
+  },
+  "santatsu-mikadoya": {
+   "title": "さんたつ「御門屋TOKYO」",
+   "url": "https://san-tatsu.jp/articles/359424/"
+  },
+  "nlab-butterbutler": {
+   "title": "ねとらぼ「バターバトラー バターミルフィユ」",
+   "url": "https://nlab.itmedia.co.jp/research/articles/4167025/"
+  },
+  "gltjp-butterbutler": {
+   "title": "GLTJP「バターバトラー 東京ギフトパレット店」",
+   "url": "https://www.gltjp.com/ja/directory/item/18797/"
+  },
+  "cotrip-shiseido": {
+   "title": "ことりっぷ「資生堂パーラー プティ フール セック プティ」",
+   "url": "https://co-trip.jp/article/538884"
+  },
+  "baila-shiseido": {
+   "title": "BAILA「資生堂パーラー銀座本店限定」",
+   "url": "https://baila.hpplus.jp/lifestyle/recipegourmet/67848"
+  },
+  "enjoytokyo-shiseido": {
+   "title": "レッツエンジョイ東京「資生堂パーラー 銀座本店ショップ」",
+   "url": "https://www.enjoytokyo.jp/spot/l_00015182/"
+  },
+  "fashionpress-shiseido": {
+   "title": "ファッションプレス「花椿ショコラ」（2022年）",
+   "url": "https://www.fashion-press.net/news/82599"
+  },
+  "santatsu-eitaro": {
+   "title": "さんたつ「榮太樓總本鋪 本店限定 玉だれ」",
+   "url": "https://san-tatsu.jp/articles/219774/"
+  },
+  "eitaro-tamadare": {
+   "title": "榮太樓總本鋪「榮太樓物語（玉だれ）」",
+   "url": "https://www.eitaro.com/news_admin/wp-content/uploads/2024/04/%E6%A6%AE%E5%A4%AA%E6%A8%93%E7%89%A9%E8%AA%9E%EF%BC%88%E7%8E%89%E3%81%A0%E3%82%8C%EF%BC%89.pdf"
+  },
+  "gltjp-tmcf": {
+   "title": "GLTJP「東京ミルクチーズ工場 ミルクチーズブッセ」",
+   "url": "https://www.gltjp.com/ja/directory/item/16218"
+  },
+  "allabout-haneda": {
+   "title": "All About「羽田空港のお土産」",
+   "url": "https://allabout.co.jp/gm/gc/512152/"
+  },
+  "fashionsnap-millimilli": {
+   "title": "FASHIONSNAP「伊勢丹新宿店にミルフィユ専門店ミリ ミリ」（2026年5月）",
+   "url": "https://www.fashionsnap.com/article/2026-05-08/milli-milli/"
+  },
+  "macaroni-millimilli": {
+   "title": "macaroni「MILLI MILLI」",
+   "url": "https://macaro-ni.jp/176376"
+  },
+  "nlab-hato": {
+   "title": "ねとらぼ「鳩サブレー 伊勢丹新宿店限定缶」",
+   "url": "https://nlab.itmedia.co.jp/research/articles/4161802/"
+  },
+  "precious-echire": {
+   "title": "Precious.jp「エシレ・マルシェ オ ブール」",
+   "url": "https://precious.jp/articles/-/60039"
+  },
+  "zaikei-echire": {
+   "title": "財経新聞「エシレ・マルシェ オ ブール オムレット・オランジュ」（2025年5月）",
+   "url": "https://zaikei.co.jp/releases/2934014/"
+  },
+  "prtimes-dore": {
+   "title": "PR TIMES「ドレ・ピーナッツスムージー」",
+   "url": "https://prtimes.jp/main/html/rd/p/000001589.000016051.html"
+  },
+  "bestcalendar-caramelcrown": {
+   "title": "ベストカレンダー「大阪限定ザ・キャラメルクラウン」",
+   "url": "https://bestcalendar.jp/press/176256"
+  },
+  "baila-drooly": {
+   "title": "BAILA「DROOLY」",
+   "url": "https://baila.hpplus.jp/lifestyle/recipegourmet/51378"
+  },
+  "enjoyosaka-custa": {
+   "title": "Enjoy Osaka Kyoto Kobe「梅田のお土産」",
+   "url": "https://enjoy-osaka-kyoto-kobe.com/ja/article/umeda_souvenir/"
   }
  },
  "hubs": [
@@ -1755,6 +2227,13 @@
    "name": "住吉",
    "kind": "街",
    "intro": "住吉大社の近くに、1店舗だけのお菓子の老舗があります。平日しか開いていないので注意してください。"
+  },
+  {
+   "id": "nihonbashi",
+   "city": "tokyo",
+   "name": "日本橋",
+   "kind": "街",
+   "intro": "江戸時代から続く老舗の本店が並ぶ街。本店でしか売らない和菓子があります。"
   }
  ],
  "featured": [
